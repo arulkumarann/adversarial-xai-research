@@ -7,7 +7,7 @@ Also pulls the small bookkeeping files (logs, selection_cifar10.json, CIFAR-10 c
 import argparse, json, subprocess, time
 from pathlib import Path
 
-SUBDIR = {"A": ("imagenet", "cheap"), "A2": ("imagenet", "cheap"), "A3": ("imagenet", "cheap"), "C": ("cifar10", "cheap"), "C2": ("cifar10", "cheap"), "B": ("imagenet", "expensive")}
+SUBDIR = {"A": ("imagenet", "cheap"), "A2": ("imagenet", "cheap"), "A3": ("imagenet", "cheap"), "C": ("cifar10", "cheap"), "C2": ("cifar10", "cheap"), "C3": ("cifar10", "cheap"), "B": ("imagenet", "expensive"), "B2": ("imagenet", "expensive"), "BC": ("cifar10", "expensive")}
 
 def run(cmd, **kw):
     return subprocess.run(cmd, capture_output=True, text=True, **kw)
