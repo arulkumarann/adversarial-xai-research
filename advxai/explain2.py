@@ -70,7 +70,7 @@ def saliency_batch(model, x, c):
     return g.abs().amax(1)  # (B,H,W)
 
 
-def ig_batch(model, x, c, steps: int = 32):
+def ig_batch(model, x, c, steps: int = 16):
     """Integrated gradients with a zero (black) baseline, midpoint rule. Signed, summed over channels."""
     total = torch.zeros_like(x)
     for k in range(steps):

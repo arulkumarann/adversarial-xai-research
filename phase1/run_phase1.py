@@ -103,7 +103,7 @@ def load_selection(a):
 def write_run_info(out: Path, a, extra=None):
     out.mkdir(parents=True, exist_ok=True)
     info = record.run_info(dict(args=vars(a), attacks={k: dict(fn=v[0].__name__, **{kk: float(vv) if isinstance(vv, float) else vv for kk, vv in v[1].items()}) for k, v in A2.ALL_ATTACKS.items()},
-                                explainers=dict(cheap=list(E2.CHEAP), expensive=list(E2.EXPENSIVE), lime_samples=300, lime_segments=50, shap_evals=400, ig_steps=32), **(extra or {})))
+                                explainers=dict(cheap=list(E2.CHEAP), expensive=list(E2.EXPENSIVE), lime_samples=300, lime_segments=50, shap_evals=400, ig_steps=16), **(extra or {})))
     with open(out / "run_info.jsonl", "a") as f:
         f.write(json.dumps(info) + "\n")
 
