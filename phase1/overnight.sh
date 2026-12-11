@@ -4,7 +4,7 @@
 cd /content/adv || exit 1
 OUT=/content/phase1_out; LOG=/content/logs; mkdir -p $OUT $LOG
 M="resnet50 densenet121 efficientnet_b0 vit_b_16 vgg16"
-N1=${N1:-100}; N2=${N2:-250}; NE=${NE:-20}
+N1=${N1:-100}; N2=${N2:-250}; NE=${NE:-20}   # must be a multiple of the chunk size (10)
 say() { echo "$(date '+%F %T') == $1" | tee -a $LOG/overnight.log; }
 
 say "stage A: ImageNet cheap tier, N=$N1"
@@ -16,7 +16,7 @@ for m in $M; do [ -f checkpoints/${m}_cifar10.pt ] || python phase1/finetune_cif
 for m in $M; do python phase1/run_phase1.py cheap --dataset cifar10 --model $m --n $N1 --out $OUT >> $LOG/C_$m.log 2>&1; touch $OUT/DONE_C_$m; say "C done $m"; done
 
 say "stage B: ImageNet expensive tier (LIME, SHAP), N=$NE"
-for m in $M; do python phase1/run_phase1.py expensive --dataset imagenet --model $m --n $NE --chunk 5 --out $OUT >> $LOG/B_$m.log 2>&1; touch $OUT/DONE_B_$m; say "B done $m"; done
+for m in $M; do python phase1/run_phase1.py expensive --dataset imagenet --model $m --n $NE --chunk 10 --out $OUT >> $LOG/B_$m.log 2>&1; touch $OUT/DONE_B_$m; say "B done $m"; done
 
 say "stage A2: ImageNet cheap tier extended to N=$N2"
 for m in $M; do python phase1/run_phase1.py cheap --dataset imagenet --model $m --n $N2 --out $OUT >> $LOG/A2_$m.log 2>&1; touch $OUT/DONE_A2_$m; say "A2 done $m"; done

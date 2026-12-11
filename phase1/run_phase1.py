@@ -190,6 +190,8 @@ def cmd_expensive(a):
             t0 = time.time()
             try:
                 delta = torch.from_numpy(np.load(src)["delta"].astype(np.float32)).to(zoo.DEVICE)
+                if len(delta) != len(x):  # the expensive tier must use the same chunk size as the cheap tier it re-uses
+                    raise ValueError(f"chunk size mismatch: cheap shard has {len(delta)} images, expensive chunk has {len(x)}; use the same --chunk")
                 xa = (x + delta).clamp(0, 1)
                 rec.write(a.dataset, a.model, "expensive", chunk, atk, explain(xa, atk), dict(seconds=round(time.time() - t0, 2), **base))
                 log(f"{a.dataset}/{a.model} expensive chunk {chunk} {atk} {time.time()-t0:.1f}s")
@@ -215,7 +217,7 @@ def main():
     p.add_argument("--model", default="resnet50", choices=zoo.MODEL_NAMES)
     p.add_argument("--models", nargs="*", default=list(zoo.MODEL_NAMES))
     p.add_argument("--n", type=int, default=250)
-    p.add_argument("--chunk", type=int, default=10)
+    p.add_argument("--chunk", type=int, default=10, help="images per shard; the expensive tier must use the same value as the cheap tier")
     p.add_argument("--attacks", nargs="*")
     p.add_argument("--out", default="phase1_out")
     p.add_argument("--selection")
