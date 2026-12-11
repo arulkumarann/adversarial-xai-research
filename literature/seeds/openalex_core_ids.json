@@ -1,0 +1,67 @@
+{
+ "Ghorbani2019": [
+  "W2962843949",
+  "Interpretation of Neural Networks Is Fragile",
+  1318
+ ],
+ "Dombrowski2019": [
+  "W2970242004",
+  "Explanations can be manipulated and geometry is to blame",
+  442
+ ],
+ "Heo2019": [
+  "W2913039310",
+  "Fooling Neural Network Interpretations via Adversarial Model Manipulation",
+  249
+ ],
+ "Zhang2020": [
+  "W2903544706",
+  "Interpretable Deep Learning under Fire",
+  94
+ ],
+ "Subramanya2019": [
+  "W2975449911",
+  "Fooling Network Interpretation in Image Classification",
+  93
+ ],
+ "Viering2019": [
+  "W2963364548",
+  "How to Manipulate CNNs to Make Them Lie: the GradCAM Case",
+  34
+ ],
+ "Survey": [
+  "W4391933803",
+  "Adversarial attacks and defenses in explainable artificial intelligence: A survey",
+  299
+ ],
+ "Quantus": [
+  "W4221159886",
+  "Quantus: An Explainable AI Toolkit for Responsible Evaluation of Neural Network Explanations and Beyond",
+  334
+ ],
+ "Sanity": [
+  "W2891612330",
+  "Sanity Checks for Saliency Maps",
+  3586
+ ],
+ "Kindermans": [
+  "W2979200397",
+  "The (Un)reliability of Saliency Methods",
+  1009
+ ],
+ "Rieger": [
+  "W3040994552",
+  "A simple defense against adversarial attacks on heatmap explanations",
+  51
+ ],
+ "GradCAM": [
+  "W2616247523",
+  "Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization",
+  9344
+ ],
+ "AutoAttack": [
+  "W3009542902",
+  "Reliable evaluation of adversarial robustness with an ensemble of diverse parameter-free attacks",
+  2910
+ ]
+}
