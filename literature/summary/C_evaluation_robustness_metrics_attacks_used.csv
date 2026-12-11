@@ -1,0 +1,21 @@
+attacks_used,papers
+Noise,12
+PGD,11
+FGSM,6
+Boundary/black-box,4
+One-pixel,4
+C&W,4
+BIM,3
+Model manipulation,2
+Data poisoning,2
+Backdoor,2
+patch,2
+label randomisation,1
+cascading parameter randomisation,1
+black-box,1
+SAFARI,1
+Adversarial patch,1
+constant input shift,1
+JSMA,1
+DeepFool,1
+UAP,1

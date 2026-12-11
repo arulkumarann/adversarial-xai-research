@@ -1,0 +1,43 @@
+metrics,papers
+Spearman,10
+Stability/Lipschitz,10
+Kendall,8
+top-k,7
+SSIM,7
+top-k intersection,6
+Randomization test,5
+Fidelity/AOPC,5
+Top-k intersection/overlap,5
+deletion/insertion,4
+cosine,4
+MSE/L2/L1 dist,3
+Pearson,3
+KL/JS divergence,2
+stability,2
+cosine similarity,2
+centre of mass,2
+MSE,2
+Sensitivity-n,2
+deletion,2
+Deletion/Insertion,2
+Infidelity,2
+EMD/Wasserstein,1
+explanation conciseness,1
+robust faithfulness,1
+fidelity,1
+Gini,1
+AOPC,1
+pointing game,1
+certified top-K pixel set,1
+explanation stability,1
+KL,1
+entropy/complexity,1
+insertion-like,1
+rank-based,1
+complexity,1
+ROAD,1
+Sensitivity,1
+Entropy/Gini/complexity,1
+Center of mass,1
+Cosine similarity,1
+Pointing game,1

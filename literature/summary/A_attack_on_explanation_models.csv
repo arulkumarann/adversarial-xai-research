@@ -1,0 +1,28 @@
+models,papers
+ResNet,15
+VGG,13
+Inception,5
+DenseNet,5
+VGG-16,3
+ViT,3
+MobileNet,3
+SqueezeNet,2
+VGG19-BN,2
+"transfer to ResNet, DenseNet",2
+DeiT,2
+AlexNet,2
+Swin,2
+small CNN,1
+"ResNet-18, AlexNet, DenseNet-121",1
+DenseNet121,1
+VGG19,1
+ResNet50,1
+InceptionV3,1
+ConvNeXt,1
+"CLIP ViT-B/16, ViT-B/32, ViT-L/14",1
+CNNs,1
+DenseNet-169 (as read from text,1
+ResNet-50,1
+unverified),1
+Inception/GoogLeNet,1
+EfficientNet,1

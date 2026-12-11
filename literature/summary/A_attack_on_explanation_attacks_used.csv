@@ -1,0 +1,35 @@
+attacks_used,papers
+Model manipulation,8
+PGD,7
+Data poisoning,7
+FGSM,7
+C&W,6
+Backdoor,6
+UAP,3
+DeepFool,3
+Boundary/black-box,3
+PGD-style optimisation,2
+adversarial patch (Brown et al.) vs. their interpretation-fooling patch,2
+Adversarial patch,2
+Genetic/evolution,2
+random sign perturbation,1
+targeted attack,1
+mass-center attack,1
+top-k attack,1
+Dombrowski explanation-target attack,1
+adversarial model manipulation,1
+red-herring,1
+explanation-aware backdoor,1
+full disguise,1
+Grad-CAM manipulation techniques T1-T4,1
+interpretation backdoor,1
+concept-targeted perturbations,1
+AttaXAI,1
+Noise,1
+UAP (PGD-based) targeting interpretation,1
+Microbial GA,1
+PGD variants,1
+ADV2,1
+One-pixel,1
+JSMA,1
+Square,1

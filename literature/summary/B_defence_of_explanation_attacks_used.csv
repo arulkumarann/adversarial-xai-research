@@ -1,0 +1,23 @@
+attacks_used,papers
+PGD,23
+FGSM,11
+Noise,11
+Model manipulation,8
+C&W,4
+Data poisoning,3
+Boundary/black-box,3
+AutoAttack,2
+Top-k/mass-center,2
+MI-FGSM,2
+JSMA,1
+top-k attack (Ghorbani) via PGD,1
+UAP,1
+DI/TI/SI,1
+Backdoor,1
+top-k,1
+BIM,1
+Adversarial patch,1
+One-pixel,1
+BIM/I-FGSM,1
+DeepFool,1
+Square,1

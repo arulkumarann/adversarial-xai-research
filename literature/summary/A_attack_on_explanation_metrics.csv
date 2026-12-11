@@ -1,0 +1,37 @@
+metrics,papers
+SSIM,5
+Fidelity/AOPC,5
+MSE,4
+IoU,4
+IoU/Jaccard,3
+Spearman rank correlation,2
+classification accuracy / success rate,2
+Grad-CAM-based checks,2
+MSE/L2/L1 dist,2
+Spearman,2
+EMD/Wasserstein,2
+top-k intersection,1
+centre-of-mass shift,1
+Pearson correlation coefficient,1
+Fooling success rate,1
+AOPC,1
+MSE between explanations,1
+detection rate,1
+max score change,1
+L1 distance between target and observed heat-map,1
+accuracy,1
+Randomization test,1
+TCAV scores,1
+cosine similarity of concept vectors,1
+MSE between explanation and target,1
+image similarity,1
+leakage rate,1
+KL / stability,1
+ROAD,1
+cosine,1
+EMD,1
+SSIM between explanations,1
+attack success rate,1
+IoU between adversarial and target interpretation,1
+L1/MSE,1
+KL/JS divergence,1

@@ -1,0 +1,37 @@
+xai_methods,papers
+Grad-CAM,24
+Gradient/Saliency,20
+SmoothGrad,18
+LIME,18
+Integrated Gradients,14
+DeepLIFT,14
+SHAP,13
+LRP,12
+Guided Backprop,11
+RISE,9
+Occlusion,9
+IG,9
+gradient,9
+Deconvnet,6
+Gradient,5
+CAM,4
+Score-CAM,4
+Grad-CAM++,4
+Gradient x Input,3
+input gradients,2
+XRAI,2
+Gradient×Input,2
+TCAV,2
+Saliency,1
+random baseline,1
+SmoothGrad variants,1
+Integrated Gradients and variants,1
+Gradient saliency,1
+SmoothGrad etc.,1
+Input x Gradient,1
+Shapley attributions of perturbation components,1
+others,1
+concept-based (CRAFT/ICE-style) dissection,1
+edge detection,1
+Anchors,1
+Counterfactual,1

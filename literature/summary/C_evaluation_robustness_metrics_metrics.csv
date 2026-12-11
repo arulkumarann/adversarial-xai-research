@@ -1,0 +1,55 @@
+metrics,papers
+Randomization test,16
+Spearman,10
+Pearson,9
+Fidelity/AOPC,8
+SSIM,4
+IoU,4
+Kendall,4
+Deletion/Insertion,4
+pointing game,3
+ROAR/ROAD,3
+Pointing game,3
+IoU/Jaccard,3
+Sensitivity-n,2
+ROAR,2
+infidelity,2
+Cosine similarity,2
+Sensitivity,2
+Stability/Lipschitz,2
+Entropy/Gini/complexity,2
+Localisation,2
+Top-k intersection/overlap,2
+KL/JS divergence,2
+Pearson (of HOG) between original and randomised explanations,1
+Spearman rank correlation,1
+Insertion,1
+Deletion,1
+AOPC,1
+max-sensitivity,1
+ROAD,1
+alignment between saliency and image edges,1
+IoU between saliency and backdoor trigger,1
+Pearson with human ratings,1
+ROAR-type removal,1
+EMD,1
+explanation distance,1
+sensitivity,1
+robustness,1
+randomisation tests,1
+Seg-Sensitivity-n,1
+localisation against bounding boxes,1
+centre of mass,1
+explanation invariance / equivariance,1
+tangent-space alignment,1
+quantitative label-leakage test,1
+KL,1
+deletion/insertion,1
+cosine similarity,1
+correlations of concept activations,1
+IoU between explanations,1
+visual / difference of attributions,1
+deletion/AOPC-style faithfulness metrics,1
+faithfulness via adversarial information masking,1
+Faithfulness correlation,1
+MSE/L2/L1 dist,1

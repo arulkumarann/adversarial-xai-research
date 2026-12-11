@@ -1,0 +1,43 @@
+defence_studied,papers
+Regularization,11
+SmoothGrad/smoothing,11
+Certified,8
+Adversarial training,8
+Softplus/β-smoothing,3
+Purification/denoising,2
+input-gradient regularisation,1
+adversarial training makes explanations concise,1
+beta-smoothing / curvature regularisation,1
+adversarial training with interpretation discrepancy regulariser,1
+verified perturbation analysis,1
+smoothed geometry,1
+SmoothGrad,1
+certified robust interpretation,1
+aggregation (mean) of several explanation methods,1
+certified robust explanations,1
+aggregation of explanation methods,1
+Debiased-CAM training,1
+MeTFA,1
+attributional robustness training,1
+faithfulness training with robust-attack inspired objective,1
+adversarial training + smoothing,1
+enhanced attributional-robustness regularisers,1
+locally smoothed explanations,1
+local gradient alignment,1
+DANCE decoy-based saliency enhancement,1
+norm-regularised adversarial training,1
+randomized smoothing for pixel-level certified explanations,1
+attribution protection using Kendall/cosine relationship,1
+attribution-aware model refinement,1
+Bayesian posterior (100 samples) layer-wise explanations,1
+adversarial training,1
+explanation-guided adversarial training,1
+saliency-constrained adaptive adversarial training,1
+provable robust saliency explanations,1
+ranking robustness training,1
+implicit regularisation,1
+adversarial training / regularisation with adversarial explanations,1
+robust attribution regularisation,1
+adversarial training + feature-map smoothing,1
+Detection,1
+Input preprocessing,1

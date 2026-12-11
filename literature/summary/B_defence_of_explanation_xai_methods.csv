@@ -1,0 +1,29 @@
+xai_methods,papers
+SmoothGrad,25
+gradient,18
+Integrated Gradients,17
+Grad-CAM,15
+LRP,12
+Gradient/Saliency,12
+LIME,9
+SHAP,8
+IG,7
+DeepLIFT,7
+Guided Backprop,6
+Grad-CAM++,6
+RISE,6
+Occlusion,3
+Counterfactual,3
+Score-CAM,2
+attention rollout,2
+Gradient×Input,2
+Gradient x Input,1
+counterfactual,1
+CAM,1
+Gradient,1
+saliency,1
+others,1
+LayerCAM,1
+gradient saliency,1
+TCAV,1
+Deconvnet,1

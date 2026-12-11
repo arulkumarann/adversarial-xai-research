@@ -1,0 +1,18 @@
+defence_studied,papers
+Adversarial training,12
+Regularization,11
+Input preprocessing,4
+Detection,4
+SmoothGrad/smoothing,3
+Random resize/pad,3
+smoothing of the geometry suggested,1
+beta-smoothing (softplus) of ReLU networks,1
+detection/ adversarial training discussed,1
+denoising / purification checks,1
+detection / hardening,1
+softplus / smoothing based defence,1
+input preprocessing,1
+adversarial training,1
+detection,1
+Certified,1
+Purification/denoising,1

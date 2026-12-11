@@ -1,0 +1,36 @@
+xai_methods,papers
+Grad-CAM,17
+LRP,10
+CAM,6
+Gradient/Saliency,6
+DeepLIFT,5
+Integrated Gradients,5
+gradient,5
+SHAP,5
+LIME,4
+Gradient,3
+Guided Backprop,3
+SmoothGrad,3
+Gradient x Input,2
+TCAV,2
+IG,2
+influence functions,1
+Simple gradient,1
+PatternAttribution,1
+SimpleGrad,1
+Relevance-CAM,1
+,1
+FFV,1
+saliency,1
+Grad-CAM-style interpreters,1
+RISE,1
+Score-CAM and others,1
+gradient-based,1
+RTS,1
+MASK,1
+Occlusion,1
+Score-CAM,1
+Gradient×Input,1
+Counterfactual,1
+Deconvnet,1
+Attention rollout/Chefer,1

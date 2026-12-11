@@ -1,0 +1,26 @@
+datasets,papers
+CIFAR-10,25
+ImageNet,24
+MNIST,21
+Fashion-MNIST,11
+GTSRB,4
+COMPAS,3
+COCO,3
+CIFAR-100,3
+Tiny ImageNet,3
+SVHN,2
+Flower,2
+MedMNIST,2
+ImageNette,2
+ChestX-ray,2
+Restricted ImageNet,1
+Adult,1
+Cityscapes,1
+IMDB,1
+ImageNet-100,1
+CUB-200,1
+Pascal VOC,1
+ImageNet-1k,1
+ImageNet-sample,1
+Imagenette,1
+Flower-17/102,1

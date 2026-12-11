@@ -1,0 +1,28 @@
+models,papers
+ResNet,30
+VGG,16
+DenseNet,6
+AlexNet,5
+MobileNet,5
+Inception/GoogLeNet,3
+BERT,3
+ViT,3
+Inception v3,2
+ResNet-50,2
+CNNs,2
+CNN,2
+Inception,2
+Swin,2
+CNN/MLP,1
+VGG-16,1
+LSTM,1
+small CNNs,1
+VGG),1
+12 CNNs (ResNet,1
+SqueezeNet,1
+ConvNeXt,1
+MLP/CNN,1
+VGG-19,1
+EfficientNet,1
+others,1
+LeNet,1
