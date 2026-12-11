@@ -608,5 +608,1935 @@
   "pdf": "/home/user/corpus/pdf/2211.15900.pdf",
   "txt": "/home/user/corpus/txt/2211.15900.txt",
   "chars": 164762
+ },
+ "on the robustness of sparse counterfactual explanations to adverse perturbations": {
+  "title": "On the robustness of sparse counterfactual explanations to adverse perturbations",
+  "year": "2023",
+  "arxiv": "2201.09051",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "On the Robustness of Sparse Counterfactual Explanations to Adverse Perturbations"
+  ],
+  "pdf": "/home/user/corpus/pdf/2201.09051.pdf",
+  "txt": "/home/user/corpus/txt/2201.09051.txt",
+  "chars": 196028
+ },
+ "robust explanation constraints for neural networks": {
+  "title": "Robust Explanation Constraints for Neural Networks",
+  "year": "2023",
+  "arxiv": "2212.08507",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2212.08507.pdf",
+  "txt": "/home/user/corpus/txt/2212.08507.txt",
+  "chars": 86802
+ },
+ "probabilistically robust recourse navigating the trade offs between costs and ro": {
+  "title": "Probabilistically Robust Recourse: Navigating the Trade-offs between Costs and Robustness in Algorithmic Recourse",
+  "year": "2023",
+  "arxiv": "2203.06768",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "Probabilistically Robust Recourse: Navigating the Trade-offs between Costs and Robustness in Algorithmic Recourse"
+  ],
+  "pdf": "/home/user/corpus/pdf/2203.06768.pdf",
+  "txt": "/home/user/corpus/txt/2203.06768.txt",
+  "chars": 154516
+ },
+ "unfooling shap and sage knockoff imputation for shapley values": {
+  "title": "Unfooling SHAP and SAGE: Knockoff Imputation for Shapley Values",
+  "year": "2023",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
+ },
+ "on the in fidelity and sensitivity of explanations": {
+  "title": "On the (In)fidelity and Sensitivity of Explanations",
+  "year": "2019",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
+ },
+ "s lime stabilized lime for model explanation": {
+  "title": "S-LIME: Stabilized-LIME for Model Explanation",
+  "year": "2021",
+  "arxiv": "2106.07875",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "S-LIME: Stabilized-LIME for Model Explanation"
+  ],
+  "pdf": "/home/user/corpus/pdf/2106.07875.pdf",
+  "txt": "/home/user/corpus/txt/2106.07875.txt",
+  "chars": 87263
+ },
+ "baylime bayesian local interpretable model agnostic explanations": {
+  "title": "BayLIME: Bayesian Local Interpretable Model-Agnostic Explanations",
+  "year": "2021",
+  "arxiv": "2012.03058",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "BayLIME: Bayesian Local Interpretable Model-Agnostic Explanations"
+  ],
+  "pdf": "/home/user/corpus/pdf/2012.03058.pdf",
+  "txt": "/home/user/corpus/txt/2012.03058.txt",
+  "chars": 95589
+ },
+ "reliable post hoc explanations modeling uncertainty in explainability": {
+  "title": "Reliable Post hoc Explanations: Modeling Uncertainty in Explainability",
+  "year": "2021",
+  "arxiv": "2008.05030",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "Reliable Post hoc Explanations: Modeling Uncertainty in Explainability"
+  ],
+  "pdf": "/home/user/corpus/pdf/2008.05030.pdf",
+  "txt": "/home/user/corpus/txt/2008.05030.txt",
+  "chars": 83090
+ },
+ "on minimizing the impact of dataset shifts on actionable explanations": {
+  "title": "On Minimizing the Impact of Dataset Shifts on Actionable Explanations",
+  "year": "2023",
+  "arxiv": "2306.06716",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "On Minimizing the Impact of Dataset Shifts on Actionable Explanations"
+  ],
+  "pdf": "/home/user/corpus/pdf/2306.06716.pdf",
+  "txt": "/home/user/corpus/txt/2306.06716.txt",
+  "chars": 90602
+ },
+ "on the robustness of removal based feature attributions": {
+  "title": "On the Robustness of Removal-Based Feature Attributions",
+  "year": "2023",
+  "arxiv": "2306.07462",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2306.07462.pdf",
+  "txt": "/home/user/corpus/txt/2306.07462.txt",
+  "chars": 282655
+ },
+ "on the robustness of global feature effect explanations": {
+  "title": "On the Robustness of Global Feature Effect Explanations",
+  "year": "2024",
+  "arxiv": "2406.09069",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "On the Robustness of Global Feature Effect Explanations"
+  ],
+  "pdf": "/home/user/corpus/pdf/2406.09069.pdf",
+  "txt": "/home/user/corpus/txt/2406.09069.txt",
+  "chars": 81337
+ },
+ "fairwashing the risk of rationalization": {
+  "title": "Fairwashing: the risk of rationalization",
+  "year": "2019",
+  "arxiv": "1901.09749",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "Fairwashing: the risk of rationalization"
+  ],
+  "pdf": "/home/user/corpus/pdf/1901.09749.pdf",
+  "txt": "/home/user/corpus/txt/1901.09749.txt",
+  "chars": 91230
+ },
+ "faking fairness via stealthily biased sampling": {
+  "title": "Faking Fairness via Stealthily Biased Sampling",
+  "year": "2020",
+  "arxiv": "1901.08291",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "Faking Fairness via Stealthily Biased Sampling"
+  ],
+  "pdf": "/home/user/corpus/pdf/1901.08291.pdf",
+  "txt": "/home/user/corpus/txt/1901.08291.txt",
+  "chars": 81250
+ },
+ "poisoning attacks on algorithmic fairness": {
+  "title": "Poisoning Attacks on Algorithmic Fairness",
+  "year": "2020",
+  "arxiv": "2004.07401",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2004.07401.pdf",
+  "txt": "/home/user/corpus/txt/2004.07401.txt",
+  "chars": 54493
+ },
+ "exacerbating algorithmic bias through fairness attacks": {
+  "title": "Exacerbating Algorithmic Bias through Fairness Attacks",
+  "year": "2021",
+  "arxiv": "2012.08723",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "Exacerbating Algorithmic Bias through Fairness Attacks"
+  ],
+  "pdf": "/home/user/corpus/pdf/2012.08723.pdf",
+  "txt": "/home/user/corpus/txt/2012.08723.txt",
+  "chars": 73225
+ },
+ "fairness through robustness investigating robustness disparity in deep learning": {
+  "title": "Fairness Through Robustness: Investigating Robustness Disparity in Deep Learning",
+  "year": "2021",
+  "arxiv": "2006.12621",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2006.12621.pdf",
+  "txt": "/home/user/corpus/txt/2006.12621.txt",
+  "chars": 199927
+ },
+ "characterizing the risk of fairwashing": {
+  "title": "Characterizing the risk of fairwashing",
+  "year": "2021",
+  "arxiv": "2106.07504",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "Characterizing the risk of fairwashing"
+  ],
+  "pdf": "/home/user/corpus/pdf/2106.07504.pdf",
+  "txt": "/home/user/corpus/txt/2106.07504.txt",
+  "chars": 239827
+ },
+ "adversarial inter group link injection degrades the fairness of graph neural net": {
+  "title": "Adversarial Inter-Group Link Injection Degrades the Fairness of Graph Neural Networks",
+  "year": "2022",
+  "arxiv": "2209.05957",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "Adversarial Inter-Group Link Injection Degrades the Fairness of Graph Neural Networks"
+  ],
+  "pdf": "/home/user/corpus/pdf/2209.05957.pdf",
+  "txt": "/home/user/corpus/txt/2209.05957.txt",
+  "chars": 88494
+ },
+ "exploiting fairness to enhance sensitive attributes reconstruction": {
+  "title": "Exploiting Fairness to Enhance Sensitive Attributes Reconstruction",
+  "year": "2023",
+  "arxiv": "2209.01215",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "Exploiting Fairness to Enhance Sensitive Attributes Reconstruction"
+  ],
+  "pdf": "/home/user/corpus/pdf/2209.01215.pdf",
+  "txt": "/home/user/corpus/txt/2209.01215.txt",
+  "chars": 183763
+ },
+ "a benchmark for interpretability methods in deep neural networks": {
+  "title": "A Benchmark for Interpretability Methods in Deep Neural Networks",
+  "year": "2019",
+  "arxiv": "1806.10758",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/1806.10758.pdf",
+  "txt": "/home/user/corpus/txt/1806.10758.txt",
+  "chars": 60847
+ },
+ "sanity checks for saliency metrics": {
+  "title": "Sanity Checks for Saliency Metrics",
+  "year": "2020",
+  "arxiv": "1912.01451",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "Sanity Checks for Saliency Metrics"
+  ],
+  "pdf": "/home/user/corpus/pdf/1912.01451.pdf",
+  "txt": "/home/user/corpus/txt/1912.01451.txt",
+  "chars": 57196
+ },
+ "evaluating explanation methods for deep learning in security": {
+  "title": "Evaluating Explanation Methods for Deep Learning in Security",
+  "year": "2020",
+  "arxiv": "1906.02108",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/1906.02108.pdf",
+  "txt": "/home/user/corpus/txt/1906.02108.txt",
+  "chars": 128667
+ },
+ "debugging tests for model explanations": {
+  "title": "Debugging Tests for Model Explanations",
+  "year": "2020",
+  "arxiv": "2011.05429",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "Debugging Tests for Model Explanations"
+  ],
+  "pdf": "/home/user/corpus/pdf/2011.05429.pdf",
+  "txt": "/home/user/corpus/txt/2011.05429.txt",
+  "chars": 119820
+ },
+ "can we trust your explanations sanity checks for interpreters in android malware": {
+  "title": "Can We Trust Your Explanations? Sanity Checks for Interpreters in Android Malware Analysis",
+  "year": "2020",
+  "arxiv": "2008.05895",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2008.05895.pdf",
+  "txt": "/home/user/corpus/txt/2008.05895.txt",
+  "chars": 134808
+ },
+ "evaluating and aggregating feature based model explanations": {
+  "title": "Evaluating and Aggregating Feature-based Model Explanations",
+  "year": "2020",
+  "arxiv": "2005.00631",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2005.00631.pdf",
+  "txt": "/home/user/corpus/txt/2005.00631.txt",
+  "chars": 93387
+ },
+ "how can i choose an explainer an application grounded evaluation of post hoc exp": {
+  "title": "How can I choose an explainer?: An Application-grounded Evaluation of Post-hoc Explanations",
+  "year": "2021",
+  "arxiv": "2101.08758",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2101.08758.pdf",
+  "txt": "/home/user/corpus/txt/2101.08758.txt",
+  "chars": 93557
+ },
+ "crowdsourcing and evaluating concept driven explanations of machine learning mod": {
+  "title": "Crowdsourcing and Evaluating Concept-driven Explanations of Machine Learning Models",
+  "year": "2021",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
+ },
+ "evaluation of similarity based explanations": {
+  "title": "Evaluation of Similarity-based Explanations",
+  "year": "2021",
+  "arxiv": "2006.04528",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "Evaluation of Similarity-based Explanations"
+  ],
+  "pdf": "/home/user/corpus/pdf/2006.04528.pdf",
+  "txt": "/home/user/corpus/txt/2006.04528.txt",
+  "chars": 125148
+ },
+ "evaluation of saliency based explainability method": {
+  "title": "Evaluation of Saliency-based Explainability Method",
+  "year": "2021",
+  "arxiv": "2106.12773",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2106.12773.pdf",
+  "txt": "/home/user/corpus/txt/2106.12773.txt",
+  "chars": 27129
+ },
+ "order in the court explainable ai methods prone to disagreement": {
+  "title": "Order in the Court: Explainable AI Methods Prone to Disagreement",
+  "year": "2021",
+  "arxiv": "2105.03287",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2105.03287.pdf",
+  "txt": "/home/user/corpus/txt/2105.03287.txt",
+  "chars": 61250
+ },
+ "manipulating and measuring model interpretability": {
+  "title": "Manipulating and Measuring Model Interpretability",
+  "year": "2021",
+  "arxiv": "1802.07810",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/1802.07810.pdf",
+  "txt": "/home/user/corpus/txt/1802.07810.txt",
+  "chars": 244539
+ },
+ "what do you see evaluation of explainable artificial intelligence xai interpreta": {
+  "title": "What Do You See?: Evaluation of Explainable Artificial Intelligence (XAI) Interpretability through Neural Backdoors",
+  "year": "2021",
+  "arxiv": "2009.10639",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2009.10639.pdf",
+  "txt": "/home/user/corpus/txt/2009.10639.txt",
+  "chars": 65671
+ },
+ "studying and exploiting the relationship between model accuracy and explanation ": {
+  "title": "Studying and Exploiting the Relationship Between Model Accuracy and Explanation Quality",
+  "year": "2021",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
+ },
+ "do feature attribution methods correctly attribute features": {
+  "title": "Do Feature Attribution Methods Correctly Attribute Features?",
+  "year": "2022",
+  "arxiv": "2104.14403",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2104.14403.pdf",
+  "txt": "/home/user/corpus/txt/2104.14403.txt",
+  "chars": 105532
+ },
+ "explain edit and understand rethinking user study design for evaluating model ex": {
+  "title": "Explain, Edit, and Understand: Rethinking User Study Design for Evaluating Model Explanations",
+  "year": "2022",
+  "arxiv": "2112.09669",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "Explain, Edit, and Understand: Rethinking User Study Design for Evaluating Model Explanations"
+  ],
+  "pdf": "/home/user/corpus/pdf/2112.09669.pdf",
+  "txt": "/home/user/corpus/txt/2112.09669.txt",
+  "chars": 63878
+ },
+ "probing gnn explainers a rigorous theoretical and empirical analysis of gnn expl": {
+  "title": "Probing GNN Explainers: A Rigorous Theoretical and Empirical Analysis of GNN Explanation Methods",
+  "year": "2022",
+  "arxiv": "2106.09078",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "Probing GNN Explainers: A Rigorous Theoretical and Empirical Analysis of GNN Explanation Methods"
+  ],
+  "pdf": "/home/user/corpus/pdf/2106.09078.pdf",
+  "txt": "/home/user/corpus/txt/2106.09078.txt",
+  "chars": 167494
+ },
+ "post hoc explanations may be ineffective for detecting unknown spurious correlat": {
+  "title": "Post hoc Explanations may be Ineffective for Detecting Unknown Spurious Correlation",
+  "year": "2022",
+  "arxiv": "2212.04629",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "Post hoc Explanations may be Ineffective for Detecting Unknown Spurious Correlation"
+  ],
+  "pdf": "/home/user/corpus/pdf/2212.04629.pdf",
+  "txt": "/home/user/corpus/txt/2212.04629.txt",
+  "chars": 90909
+ },
+ "benchmarking perturbation based saliency maps for explaining atari agents": {
+  "title": "Benchmarking Perturbation-Based Saliency Maps for Explaining Atari Agents",
+  "year": "2022",
+  "arxiv": "2101.07312",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "Benchmarking Perturbation-based Saliency Maps for Explaining Atari Agents"
+  ],
+  "pdf": "/home/user/corpus/pdf/2101.07312.pdf",
+  "txt": "/home/user/corpus/txt/2101.07312.txt",
+  "chars": 73444
+ },
+ "sanity simulations for saliency methods": {
+  "title": "Sanity Simulations for Saliency Methods",
+  "year": "2022",
+  "arxiv": "2105.06506",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2105.06506.pdf",
+  "txt": "/home/user/corpus/txt/2105.06506.txt",
+  "chars": 231964
+ },
+ "fairness via explanation quality evaluating disparities in the quality of post h": {
+  "title": "Fairness via Explanation Quality: Evaluating Disparities in the Quality of Post hoc Explanations",
+  "year": "2022",
+  "arxiv": "2205.07277",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "Fairness via Explanation Quality: Evaluating Disparities in the Quality of Post hoc Explanations"
+  ],
+  "pdf": "/home/user/corpus/pdf/2205.07277.pdf",
+  "txt": "/home/user/corpus/txt/2205.07277.txt",
+  "chars": 90316
+ },
+ "on the connection between adversarial robustness and saliency map interpretabili": {
+  "title": "On the Connection Between Adversarial Robustness and Saliency Map Interpretability",
+  "year": "2019",
+  "arxiv": "1905.04172",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/1905.04172.pdf",
+  "txt": "/home/user/corpus/txt/1905.04172.txt",
+  "chars": 90492
+ },
+ "on relating explanations and adversarial examples": {
+  "title": "On Relating Explanations and Adversarial Examples",
+  "year": "2019",
+  "arxiv": "",
+  "status": "ok",
+  "via": "openalex_oa_pdf:researchmgt.monash.edu",
+  "pdf": "/home/user/corpus/pdf/oa_0099.pdf",
+  "txt": "/home/user/corpus/txt/oa_0099.txt",
+  "chars": 44516
+ },
+ "robustness in machine learning explanations does it matter": {
+  "title": "Robustness in Machine Learning Explanations: Does It Matter?",
+  "year": "2020",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
+ },
+ "explainable ai xai concepts taxonomies opportunities and challenges toward respo": {
+  "title": "Explainable AI (XAI): Concepts, taxonomies, opportunities and challenges toward responsible AI",
+  "year": "2020",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
+ },
+ "when explainability meets adversarial learning detecting adversarial examples us": {
+  "title": "When Explainability Meets Adversarial Learning: Detecting Adversarial Examples using SHAP Signatures",
+  "year": "2020",
+  "arxiv": "1909.03418",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/1909.03418.pdf",
+  "txt": "/home/user/corpus/txt/1909.03418.txt",
+  "chars": 64058
+ },
+ "captum a unified and generic model interpretability library for pytorch": {
+  "title": "Captum: A unified and generic model interpretability library for PyTorch",
+  "year": "2020",
+  "arxiv": "2009.07896",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2009.07896.pdf",
+  "txt": "/home/user/corpus/txt/2009.07896.txt",
+  "chars": 24588
+ },
+ "on saliency maps and adversarial robustness": {
+  "title": "On Saliency Maps and Adversarial Robustness",
+  "year": "2020",
+  "arxiv": "2006.07828",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2006.07828.pdf",
+  "txt": "/home/user/corpus/txt/2006.07828.txt",
+  "chars": 68143
+ },
+ "explainable ai for inspecting adversarial attacks on deep neural networks": {
+  "title": "Explainable AI for Inspecting Adversarial Attacks on Deep Neural Networks",
+  "year": "2020",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
+ },
+ "an adversarial approach for explaining the predictions of deep neural networks": {
+  "title": "An Adversarial Approach for Explaining the Predictions of Deep Neural Networks",
+  "year": "2021",
+  "arxiv": "2005.10284",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "An Adversarial Approach for Explaining the Predictions of Deep Neural Networks"
+  ],
+  "pdf": "/home/user/corpus/pdf/2005.10284.pdf",
+  "txt": "/home/user/corpus/txt/2005.10284.txt",
+  "chars": 155329
+ },
+ "notions of explainability and evaluation approaches for explainable artificial i": {
+  "title": "Notions of explainability and evaluation approaches for explainable artificial intelligence",
+  "year": "2021",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
+ },
+ "carla a python library to benchmark algorithmic recourse and counterfactual expl": {
+  "title": "CARLA: A Python Library to Benchmark Algorithmic Recourse and Counterfactual Explanation Algorithms",
+  "year": "2021",
+  "arxiv": "2108.00783",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2108.00783.pdf",
+  "txt": "/home/user/corpus/txt/2108.00783.txt",
+  "chars": 88570
+ },
+ "synthetic benchmarks for scientific research in explainable machine learning": {
+  "title": "Synthetic Benchmarks for Scientific Research in Explainable Machine Learning",
+  "year": "2021",
+  "arxiv": "2106.12543",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2106.12543.pdf",
+  "txt": "/home/user/corpus/txt/2106.12543.txt",
+  "chars": 109486
+ },
+ "clevr xai a benchmark dataset for the ground truth evaluation of neural network ": {
+  "title": "CLEVR-XAI: A benchmark dataset for the ground truth evaluation of neural network explanations",
+  "year": "2022",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
+ },
+ "openxai towards a transparent evaluation of model explanations": {
+  "title": "OpenXAI: Towards a Transparent Evaluation of Model Explanations",
+  "year": "2022",
+  "arxiv": "2206.11104",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2206.11104.pdf",
+  "txt": "/home/user/corpus/txt/2206.11104.txt",
+  "chars": 122969
+ },
+ "quantus an explainable ai toolkit for responsible evaluation of neural network e": {
+  "title": "Quantus: An Explainable AI Toolkit for Responsible Evaluation of Neural Network Explanations",
+  "year": "2023",
+  "arxiv": "2202.06861",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   0.86,
+   "Quantus: An Explainable AI Toolkit for Responsible Evaluation of Neural Network Explanations and Beyond"
+  ],
+  "pdf": "/home/user/corpus/pdf/2202.06861.pdf",
+  "txt": "/home/user/corpus/txt/2202.06861.txt",
+  "chars": 35420
+ },
+ "adversarial attacks in explainable machine learning a survey of threats against ": {
+  "title": "Adversarial Attacks in Explainable Machine Learning: A Survey of Threats Against Models and Humans",
+  "year": "2024",
+  "arxiv": "2107.01943",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2107.01943.pdf",
+  "txt": "/home/user/corpus/txt/2107.01943.txt",
+  "chars": 144049
+ },
+ "birds look like cars adversarial analysis of intrinsically interpretable deep le": {
+  "title": "Birds look like cars: adversarial analysis of intrinsically interpretable deep learning",
+  "year": "2025",
+  "arxiv": "2503.08636",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2503.08636.pdf",
+  "txt": "/home/user/corpus/txt/2503.08636.txt",
+  "chars": 105580
+ },
+ "resilience of bayesian layer wise explanations under adversarial attacks": {
+  "title": "Resilience of Bayesian Layer-Wise Explanations under Adversarial Attacks",
+  "year": "2022",
+  "arxiv": "2102.11010",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2102.11010.pdf",
+  "txt": "/home/user/corpus/txt/2102.11010.txt",
+  "chars": 84304
+ },
+ "impact of adversarial attacks on deep learning model explainability": {
+  "title": "Impact of Adversarial Attacks on Deep Learning Model Explainability",
+  "year": "2024",
+  "arxiv": "2412.11119",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2412.11119.pdf",
+  "txt": "/home/user/corpus/txt/2412.11119.txt",
+  "chars": 44318
+ },
+ "unifying vxai a systematic review and framework for the evaluation of explainabl": {
+  "title": "Unifying VXAI: A Systematic Review and Framework for the Evaluation of Explainable AI",
+  "year": "2026",
+  "arxiv": "2506.15408",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2506.15408.pdf",
+  "txt": "/home/user/corpus/txt/2506.15408.txt",
+  "chars": 352490
+ },
+ "a view on vulnerabilites the security challenges of xai": {
+  "title": "A View on Vulnerabilites: The Security Challenges of XAI",
+  "year": "2025",
+  "arxiv": "",
+  "status": "ok",
+  "via": "openalex_oa_pdf:drops.dagstuhl.de",
+  "pdf": "/home/user/corpus/pdf/oa_0119.pdf",
+  "txt": "/home/user/corpus/txt/oa_0119.txt",
+  "chars": 95730
+ },
+ "backdoor attacks on the dnn interpretation system": {
+  "title": "Backdoor Attacks on the DNN Interpretation System",
+  "year": "2022",
+  "arxiv": "2011.10698",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2011.10698.pdf",
+  "txt": "/home/user/corpus/txt/2011.10698.txt",
+  "chars": 86403
+ },
+ "evaluating the robustness of explainable ai in medical image recognition under n": {
+  "title": "Evaluating the robustness of explainable AI in medical image recognition under natural and adversarial data corruption",
+  "year": "2025",
+  "arxiv": "",
+  "status": "ok",
+  "via": "openalex_oa_pdf:link.springer.com",
+  "pdf": "/home/user/corpus/pdf/oa_0121.pdf",
+  "txt": "/home/user/corpus/txt/oa_0121.txt",
+  "chars": 70752
+ },
+ "robust adversarial attack against explainable deep classification models based o": {
+  "title": "Robust Adversarial Attack Against Explainable Deep Classification Models Based on Adversarial Images With Different Patch Sizes and Perturbation Ratios",
+  "year": "2021",
+  "arxiv": "",
+  "status": "blocked",
+  "via": "openalex_oa_pdf:ieeexplore.ieee.org",
+  "detail": "http404"
+ },
+ "on the robustness of explanations of deep neural network models a survey": {
+  "title": "On the Robustness of Explanations of Deep Neural Network Models: A Survey",
+  "year": "2022",
+  "arxiv": "2211.04780",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2211.04780.pdf",
+  "txt": "/home/user/corpus/txt/2211.04780.txt",
+  "chars": 170283
+ },
+ "unveiling the anatomy of adversarial attacks concept based xai dissection of cnn": {
+  "title": "Unveiling the Anatomy of Adversarial Attacks: Concept-Based XAI Dissection of CNNs",
+  "year": "2024",
+  "arxiv": "2403.16782",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2403.16782.pdf",
+  "txt": "/home/user/corpus/txt/2403.16782.txt",
+  "chars": 101249
+ },
+ "right predictions misleading explanations on the vulnerability of vision languag": {
+  "title": "Right Predictions, Misleading Explanations: On the Vulnerability of Vision-Language Model Explanations",
+  "year": "2026",
+  "arxiv": "2605.16651",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2605.16651.pdf",
+  "txt": "/home/user/corpus/txt/2605.16651.txt",
+  "chars": 67647
+ },
+ "anti adversarially manipulated attributions for weakly and semi supervised seman": {
+  "title": "Anti-Adversarially Manipulated Attributions for Weakly and Semi-Supervised Semantic Segmentation",
+  "year": "2021",
+  "arxiv": "2103.08896",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2103.08896.pdf",
+  "txt": "/home/user/corpus/txt/2103.08896.txt",
+  "chars": 72742
+ },
+ "anti adversarially manipulated attributions for weakly supervised semantic segme": {
+  "title": "Anti-Adversarially Manipulated Attributions for Weakly Supervised Semantic Segmentation and Object Localization",
+  "year": "2022",
+  "arxiv": "2204.04890",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2204.04890.pdf",
+  "txt": "/home/user/corpus/txt/2204.04890.txt",
+  "chars": 126474
+ },
+ "the impact of adversarial attacks on interpretable semantic segmentation in cybe": {
+  "title": "The Impact of Adversarial Attacks on Interpretable Semantic Segmentation in Cyber\u2013Physical Systems",
+  "year": "2023",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
+ },
+ "building reliable explanations of unreliable neural networks locally smoothing p": {
+  "title": "Building Reliable Explanations of Unreliable Neural Networks: Locally Smoothing Perspective of Model Interpretation",
+  "year": "2021",
+  "arxiv": "2103.14332",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2103.14332.pdf",
+  "txt": "/home/user/corpus/txt/2103.14332.txt",
+  "chars": 132868
+ },
+ "pasa attack agnostic unsupervised adversarial detection using prediction attribu": {
+  "title": "PASA: Attack Agnostic Unsupervised Adversarial Detection Using Prediction & Attribution Sensitivity Analysis",
+  "year": "2024",
+  "arxiv": "2404.10789",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2404.10789.pdf",
+  "txt": "/home/user/corpus/txt/2404.10789.txt",
+  "chars": 211442
+ },
+ "evaluation of the explanatory power of layer wise relevance propagation using ad": {
+  "title": "Evaluation of the Explanatory Power Of Layer-wise Relevance Propagation using Adversarial Examples",
+  "year": "2023",
+  "arxiv": "",
+  "status": "ok",
+  "via": "openalex_oa_pdf:link.springer.com",
+  "pdf": "/home/user/corpus/pdf/oa_0131.pdf",
+  "txt": "/home/user/corpus/txt/oa_0131.txt",
+  "chars": 65742
+ },
+ "exad an ensemble approach for explanation based adversarial detection": {
+  "title": "ExAD: An Ensemble Approach for Explanation-based Adversarial Detection",
+  "year": "2021",
+  "arxiv": "2103.11526",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2103.11526.pdf",
+  "txt": "/home/user/corpus/txt/2103.11526.txt",
+  "chars": 122931
+ },
+ "diffgradcam a class activation map using the full model decision to solve unaddr": {
+  "title": "DiffGradCAM: A Class Activation Map Using the Full Model Decision to Solve Unaddressed Adversarial Attacks",
+  "year": "2026",
+  "arxiv": "2506.08514",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2506.08514.pdf",
+  "txt": "/home/user/corpus/txt/2506.08514.txt",
+  "chars": 62324
+ },
+ "raid real time xai guided adversarial attacks for edge deployed neural networks": {
+  "title": "RAID: Real-Time XAI-Guided Adversarial Attacks for Edge-Deployed Neural Networks",
+  "year": "2026",
+  "arxiv": "",
+  "status": "blocked",
+  "via": "openalex_oa_pdf:www.techrxiv.org",
+  "detail": "http403"
+ },
+ "exiaa explainable injections for adversarial attack": {
+  "title": "eXIAA: eXplainable Injections for Adversarial Attack",
+  "year": "2025",
+  "arxiv": "2511.10088",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2511.10088.pdf",
+  "txt": "/home/user/corpus/txt/2511.10088.txt",
+  "chars": 62584
+ },
+ "training for trustworthy saliency maps adversarial training meets feature map sm": {
+  "title": "Training for Trustworthy Saliency Maps: Adversarial Training Meets Feature-Map Smoothing",
+  "year": "2026",
+  "arxiv": "2603.07302",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2603.07302.pdf",
+  "txt": "/home/user/corpus/txt/2603.07302.txt",
+  "chars": 110995
+ },
+ "compositional dual trigger backdoors for independent prediction and explanation ": {
+  "title": "Compositional Dual-Trigger Backdoors for Independent Prediction and Explanation Manipulation",
+  "year": "2026",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
+ },
+ "on the in fidelity and sensitivity for explanations": {
+  "title": "On the (In)fidelity and Sensitivity for Explanations",
+  "year": "2019",
+  "arxiv": "1901.09392",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/1901.09392.pdf",
+  "txt": "/home/user/corpus/txt/1901.09392.txt",
+  "chars": 92261
+ },
+ "do input gradients highlight discriminative features": {
+  "title": "Do Input Gradients Highlight Discriminative Features?",
+  "year": "2021",
+  "arxiv": "2102.12781",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2102.12781.pdf",
+  "txt": "/home/user/corpus/txt/2102.12781.txt",
+  "chars": 185583
+ },
+ "rethinking the role of gradient based attribution methods for model interpretabi": {
+  "title": "Rethinking the Role of Gradient-Based Attribution Methods for Model Interpretability",
+  "year": "2021",
+  "arxiv": "2006.09128",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2006.09128.pdf",
+  "txt": "/home/user/corpus/txt/2006.09128.txt",
+  "chars": 63923
+ },
+ "improving interpretation faithfulness for vision transformers": {
+  "title": "Improving Interpretation Faithfulness for Vision Transformers",
+  "year": "2024",
+  "arxiv": "2311.17983",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2311.17983.pdf",
+  "txt": "/home/user/corpus/txt/2311.17983.txt",
+  "chars": 138850
+ },
+ "heat and blur an effective and fast defense against adversarial examples": {
+  "title": "Heat and Blur: An Effective and Fast Defense Against Adversarial Examples",
+  "year": "2020",
+  "arxiv": "2003.07573",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2003.07573.pdf",
+  "txt": "/home/user/corpus/txt/2003.07573.txt",
+  "chars": 51484
+ },
+ "singleadv single class target specific attack against interpretable deep learnin": {
+  "title": "SingleADV: Single-Class Target-Specific Attack Against Interpretable Deep Learning Systems",
+  "year": "2024",
+  "arxiv": "2307.06484",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2307.06484.pdf",
+  "txt": "/home/user/corpus/txt/2307.06484.txt",
+  "chars": 106708
+ },
+ "sparse attacks for manipulating explanations in deep neural network models": {
+  "title": "Sparse Attacks for Manipulating Explanations in Deep Neural Network Models",
+  "year": "2023",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
+ },
+ "revealing vulnerabilities of neural networks in parameter learning and defense a": {
+  "title": "Revealing Vulnerabilities of Neural Networks in Parameter Learning and Defense Against Explanation-Aware Backdoors",
+  "year": "2024",
+  "arxiv": "2403.16569",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2403.16569.pdf",
+  "txt": "/home/user/corpus/txt/2403.16569.txt",
+  "chars": 129651
+ },
+ "improving adversarial robustness of attribution via implicit regularization": {
+  "title": "Improving Adversarial Robustness of Attribution via Implicit Regularization",
+  "year": "2026",
+  "arxiv": "2605.29983",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2605.29983.pdf",
+  "txt": "/home/user/corpus/txt/2605.29983.txt",
+  "chars": 214452
+ },
+ "on the effectiveness of explanation aware adversarial training": {
+  "title": "On the Effectiveness of Explanation-Aware Adversarial Training",
+  "year": "2026",
+  "arxiv": "",
+  "status": "ok",
+  "via": "openalex_oa_pdf:publikationen.bibliothek.kit.edu",
+  "pdf": "/home/user/corpus/pdf/oa_0147.pdf",
+  "txt": "/home/user/corpus/txt/oa_0147.txt",
+  "chars": 162522
+ },
+ "the perceived fragility of explanations in audio models manipulation of attribut": {
+  "title": "The Perceived Fragility of Explanations in Audio Models: Manipulation of Attribution with Unchanged Predictions",
+  "year": "2026",
+  "arxiv": "2606.14466",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2606.14466.pdf",
+  "txt": "/home/user/corpus/txt/2606.14466.txt",
+  "chars": 34518
+ },
+ "ml loo detecting adversarial examples with feature attribution": {
+  "title": "ML-LOO: Detecting Adversarial Examples with Feature Attribution",
+  "year": "2020",
+  "arxiv": "1906.03499",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/1906.03499.pdf",
+  "txt": "/home/user/corpus/txt/1906.03499.txt",
+  "chars": 135164
+ },
+ "don t lie to me robust and efficient explainability with verified perturbation a": {
+  "title": "Don't Lie to Me! Robust and Efficient Explainability with Verified Perturbation Analysis",
+  "year": "2023",
+  "arxiv": "2202.07728",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2202.07728.pdf",
+  "txt": "/home/user/corpus/txt/2202.07728.txt",
+  "chars": 108267
+ },
+ "noisegrad enhancing explanations by introducing stochasticity to model weights": {
+  "title": "NoiseGrad \u2014 Enhancing Explanations by Introducing Stochasticity to Model Weights",
+  "year": "2022",
+  "arxiv": "2106.10185",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2106.10185.pdf",
+  "txt": "/home/user/corpus/txt/2106.10185.txt",
+  "chars": 106064
+ },
+ "saliency methods for explaining adversarial attacks": {
+  "title": "Saliency Methods for Explaining Adversarial Attacks",
+  "year": "2019",
+  "arxiv": "1908.08413",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/1908.08413.pdf",
+  "txt": "/home/user/corpus/txt/1908.08413.txt",
+  "chars": 24473
+ },
+ "xai based detection of adversarial attacks on deepfake detectors": {
+  "title": "XAI-Based Detection of Adversarial Attacks on Deepfake Detectors",
+  "year": "2024",
+  "arxiv": "2403.02955",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2403.02955.pdf",
+  "txt": "/home/user/corpus/txt/2403.02955.txt",
+  "chars": 75416
+ },
+ "fooling explanations in text classifiers": {
+  "title": "Fooling Explanations in Text Classifiers",
+  "year": "2022",
+  "arxiv": "2206.03178",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2206.03178.pdf",
+  "txt": "/home/user/corpus/txt/2206.03178.txt",
+  "chars": 56576
+ },
+ "graph neural network explanations are fragile": {
+  "title": "Graph Neural Network Explanations are Fragile",
+  "year": "2024",
+  "arxiv": "2406.03193",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2406.03193.pdf",
+  "txt": "/home/user/corpus/txt/2406.03193.txt",
+  "chars": 104368
+ },
+ "pixel level certified explanations via randomized smoothing": {
+  "title": "Pixel-level Certified Explanations via Randomized Smoothing",
+  "year": "2025",
+  "arxiv": "2506.15499",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2506.15499.pdf",
+  "txt": "/home/user/corpus/txt/2506.15499.txt",
+  "chars": 154456
+ },
+ "robust explanation for free or at the cost of faithfulness": {
+  "title": "Robust Explanation for Free or At the Cost of Faithfulness",
+  "year": "2023",
+  "arxiv": "",
+  "status": "ok",
+  "via": "openalex_oa_pdf:proceedings.mlr.press",
+  "pdf": "/home/user/corpus/pdf/oa_0157.pdf",
+  "txt": "/home/user/corpus/txt/oa_0157.txt",
+  "chars": 140689
+ },
+ "towards black box adversarial attacks on interpretable deep learning systems": {
+  "title": "Towards Black-Box Adversarial Attacks on Interpretable Deep Learning Systems",
+  "year": "2022",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
+ },
+ "a simple and effective method to defend against saliency map attack": {
+  "title": "A Simple and Effective Method to Defend Against Saliency Map Attack",
+  "year": "2021",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
+ },
+ "scaat improving neural network interpretability via saliency constrained adaptiv": {
+  "title": "SCAAT: Improving Neural Network Interpretability via Saliency Constrained Adaptive Adversarial Training",
+  "year": "2023",
+  "arxiv": "2311.05143",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2311.05143.pdf",
+  "txt": "/home/user/corpus/txt/2311.05143.txt",
+  "chars": 53538
+ },
+ "influence based attributions can be manipulated": {
+  "title": "Influence-based Attributions can be Manipulated",
+  "year": "2026",
+  "arxiv": "2409.05208",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2409.05208.pdf",
+  "txt": "/home/user/corpus/txt/2409.05208.txt",
+  "chars": 96449
+ },
+ "composite explanation aware attacks": {
+  "title": "Composite Explanation-Aware Attacks",
+  "year": "2025",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
+ },
+ "provable robust saliency based explanations": {
+  "title": "Provable Robust Saliency-based Explanations",
+  "year": "2022",
+  "arxiv": "2212.14106",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2212.14106.pdf",
+  "txt": "/home/user/corpus/txt/2212.14106.txt",
+  "chars": 186156
+ },
+ "a non global disturbance targeted adversarial example algorithm combined with c ": {
+  "title": "A non-global disturbance targeted adversarial example algorithm combined with C&W and Grad-Cam",
+  "year": "2023",
+  "arxiv": "",
+  "status": "ok",
+  "via": "openalex_oa_pdf:www.researchsquare.com",
+  "pdf": "/home/user/corpus/pdf/oa_0164.pdf",
+  "txt": "/home/user/corpus/txt/oa_0164.txt",
+  "chars": 40893
+ },
+ "explainable adversarial attacks on coarse to fine classifiers": {
+  "title": "Explainable Adversarial Attacks on Coarse-to-Fine Classifiers",
+  "year": "2025",
+  "arxiv": "2501.10906",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2501.10906.pdf",
+  "txt": "/home/user/corpus/txt/2501.10906.txt",
+  "chars": 36335
+ },
+ "attribution for enhanced explanation with transferable adversarial exploration": {
+  "title": "Attribution for Enhanced Explanation with Transferable Adversarial eXploration",
+  "year": "2024",
+  "arxiv": "2412.19523",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2412.19523.pdf",
+  "txt": "/home/user/corpus/txt/2412.19523.txt",
+  "chars": 211358
+ },
+ "post hoc explanations fail to achieve their purpose in adversarial contexts": {
+  "title": "Post-Hoc Explanations Fail to Achieve their Purpose in Adversarial Contexts",
+  "year": "2022",
+  "arxiv": "2201.10295",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2201.10295.pdf",
+  "txt": "/home/user/corpus/txt/2201.10295.txt",
+  "chars": 245778
+ },
+ "model extraction from counterfactual explanations": {
+  "title": "Model extraction from counterfactual explanations",
+  "year": "2020",
+  "arxiv": "2009.01884",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2009.01884.pdf",
+  "txt": "/home/user/corpus/txt/2009.01884.txt",
+  "chars": 94381
+ },
+ "jointly attacking graph neural network and its explanations": {
+  "title": "Jointly Attacking Graph Neural Network and its Explanations",
+  "year": "2023",
+  "arxiv": "2108.03388",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2108.03388.pdf",
+  "txt": "/home/user/corpus/txt/2108.03388.txt",
+  "chars": 98710
+ },
+ "bridging adversarial robustness and gradient interpretability": {
+  "title": "Bridging Adversarial Robustness and Gradient Interpretability",
+  "year": "2019",
+  "arxiv": "1903.11626",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/1903.11626.pdf",
+  "txt": "/home/user/corpus/txt/1903.11626.txt",
+  "chars": 43083
+ },
+ "xrand differentially private defense against explanation guided attacks": {
+  "title": "XRand: Differentially Private Defense against Explanation-Guided Attacks",
+  "year": "2023",
+  "arxiv": "2212.04454",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2212.04454.pdf",
+  "txt": "/home/user/corpus/txt/2212.04454.txt",
+  "chars": 108128
+ },
+ "aggregating explanation methods for stable and robust explainability": {
+  "title": "Aggregating explanation methods for stable and robust explainability",
+  "year": "2019",
+  "arxiv": "1903.00519",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/1903.00519.pdf",
+  "txt": "/home/user/corpus/txt/1903.00519.txt",
+  "chars": 77321
+ },
+ "the manifold hypothesis for gradient based explanations": {
+  "title": "The Manifold Hypothesis for Gradient-Based Explanations",
+  "year": "2023",
+  "arxiv": "2206.07387",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2206.07387.pdf",
+  "txt": "/home/user/corpus/txt/2206.07387.txt",
+  "chars": 137131
+ },
+ "don t be fooled label leakage in explanation methods and the importance of their": {
+  "title": "Don't be fooled: label leakage in explanation methods and the importance of their quantitative evaluation",
+  "year": "2023",
+  "arxiv": "2302.12893",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2302.12893.pdf",
+  "txt": "/home/user/corpus/txt/2302.12893.txt",
+  "chars": 122320
+ },
+ "attribution driven causal analysis for detection of adversarial examples": {
+  "title": "Attribution-driven Causal Analysis for Detection of Adversarial Examples",
+  "year": "2019",
+  "arxiv": "1903.05821",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/1903.05821.pdf",
+  "txt": "/home/user/corpus/txt/1903.05821.txt",
+  "chars": 42721
+ },
+ "interpretation of neural networks is susceptible to universal adversarial pertur": {
+  "title": "Interpretation of Neural Networks is Susceptible to Universal Adversarial Perturbations",
+  "year": "2023",
+  "arxiv": "2212.03095",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2212.03095.pdf",
+  "txt": "/home/user/corpus/txt/2212.03095.txt",
+  "chars": 55533
+ },
+ "robust ranking explanations": {
+  "title": "Robust Ranking Explanations",
+  "year": "2023",
+  "arxiv": "2307.04024",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2307.04024.pdf",
+  "txt": "/home/user/corpus/txt/2307.04024.txt",
+  "chars": 75565
+ },
+ "interpretability adversarial example detection through multi interpretation aggr": {
+  "title": "Interpretability adversarial example detection through multi-interpretation aggregation comparison",
+  "year": "2025",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
+ },
+ "concise explanations of neural networks using adversarial training": {
+  "title": "Concise Explanations of Neural Networks using Adversarial Training",
+  "year": "2020",
+  "arxiv": "1810.06583",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/1810.06583.pdf",
+  "txt": "/home/user/corpus/txt/1810.06583.txt",
+  "chars": 133779
+ },
+ "adversarial counterfactual visual explanations": {
+  "title": "Adversarial Counterfactual Visual Explanations",
+  "year": "2023",
+  "arxiv": "2303.09962",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2303.09962.pdf",
+  "txt": "/home/user/corpus/txt/2303.09962.txt",
+  "chars": 96986
+ },
+ "certifiably robust interpretation in deep learning": {
+  "title": "Certifiably Robust Interpretation in Deep Learning",
+  "year": "2019",
+  "arxiv": "1905.12105",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/1905.12105.pdf",
+  "txt": "/home/user/corpus/txt/1905.12105.txt",
+  "chars": 76847
+ },
+ "evaluating feature attribution methods in the image domain": {
+  "title": "Evaluating feature attribution methods in the image domain",
+  "year": "2024",
+  "arxiv": "2202.12270",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2202.12270.pdf",
+  "txt": "/home/user/corpus/txt/2202.12270.txt",
+  "chars": 112028
+ },
+ "why the failure how adversarial examples can provide insights for interpretable ": {
+  "title": "Why the Failure? How Adversarial Examples Can Provide Insights for Interpretable Machine Learning",
+  "year": "2018",
+  "arxiv": "",
+  "status": "ok",
+  "via": "openalex_oa_pdf:discovery.ucl.ac.uk",
+  "pdf": "/home/user/corpus/pdf/oa_0183.pdf",
+  "txt": "/home/user/corpus/txt/oa_0183.txt",
+  "chars": 61763
+ },
+ "detection defense against adversarial attacks with saliency map": {
+  "title": "Detection defense against adversarial attacks with saliency map",
+  "year": "2021",
+  "arxiv": "2009.02738",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2009.02738.pdf",
+  "txt": "/home/user/corpus/txt/2009.02738.txt",
+  "chars": 72533
+ },
+ "adversarial training for improving model robustness look at both prediction and ": {
+  "title": "Adversarial Training for Improving Model Robustness? Look at Both Prediction and Interpretation",
+  "year": "2022",
+  "arxiv": "2203.12709",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2203.12709.pdf",
+  "txt": "/home/user/corpus/txt/2203.12709.txt",
+  "chars": 74984
+ },
+ "evaluating the robustness of interpretability methods through explanation invari": {
+  "title": "Evaluating the Robustness of Interpretability Methods through Explanation Invariance and Equivariance",
+  "year": "2023",
+  "arxiv": "2304.06715",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2304.06715.pdf",
+  "txt": "/home/user/corpus/txt/2304.06715.txt",
+  "chars": 152153
+ },
+ "far a general framework for attributional robustness": {
+  "title": "FAR: A General Framework for Attributional Robustness",
+  "year": "2021",
+  "arxiv": "2010.07393",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2010.07393.pdf",
+  "txt": "/home/user/corpus/txt/2010.07393.txt",
+  "chars": 55538
+ },
+ "interpreting attributions and interactions of adversarial attacks": {
+  "title": "Interpreting Attributions and Interactions of Adversarial Attacks",
+  "year": "2021",
+  "arxiv": "2108.06895",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2108.06895.pdf",
+  "txt": "/home/user/corpus/txt/2108.06895.txt",
+  "chars": 105921
+ },
+ "how explainable are adversarially robust cnns": {
+  "title": "How explainable are adversarially-robust CNNs?",
+  "year": "2022",
+  "arxiv": "2205.13042",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2205.13042.pdf",
+  "txt": "/home/user/corpus/txt/2205.13042.txt",
+  "chars": 169942
+ },
+ "dance enhancing saliency maps using decoys": {
+  "title": "DANCE: Enhancing saliency maps using decoys",
+  "year": "2020",
+  "arxiv": "2002.00526",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2002.00526.pdf",
+  "txt": "/home/user/corpus/txt/2002.00526.txt",
+  "chars": 70391
+ },
+ "explainability guided defense attribution aware model refinement against adversa": {
+  "title": "Explainability-Guided Defense: Attribution-Aware Model Refinement Against Adversarial Data Attacks",
+  "year": "2025",
+  "arxiv": "2601.00968",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2601.00968.pdf",
+  "txt": "/home/user/corpus/txt/2601.00968.txt",
+  "chars": 224129
+ },
+ "explanation guided adversarial training for robust and interpretable models": {
+  "title": "Explanation-Guided Adversarial Training for Robust and Interpretable Models",
+  "year": "2026",
+  "arxiv": "2603.01938",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2603.01938.pdf",
+  "txt": "/home/user/corpus/txt/2603.01938.txt",
+  "chars": 109775
+ },
+ "feature attribution stability suite how stable are post hoc attributions": {
+  "title": "Feature Attribution Stability Suite: How Stable Are Post-Hoc Attributions?",
+  "year": "2026",
+  "arxiv": "2604.02532",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2604.02532.pdf",
+  "txt": "/home/user/corpus/txt/2604.02532.txt",
+  "chars": 82049
+ },
+ "towards hiding adversarial examples from network interpretation": {
+  "title": "Towards Hiding Adversarial Examples from Network Interpretation",
+  "year": "2018",
+  "arxiv": "1812.02843",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/1812.02843.pdf",
+  "txt": "/home/user/corpus/txt/1812.02843.txt",
+  "chars": 65968
+ },
+ "secure diagnostics adversarial robustness meets clinical interpretability": {
+  "title": "Secure Diagnostics: Adversarial Robustness Meets Clinical Interpretability",
+  "year": "2025",
+  "arxiv": "2504.05483",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2504.05483.pdf",
+  "txt": "/home/user/corpus/txt/2504.05483.txt",
+  "chars": 67581
+ },
+ "spann detecting multiple adversarial patches on cnns by spanning saliency thresh": {
+  "title": "SpaNN: Detecting Multiple Adversarial Patches on CNNs by Spanning Saliency Thresholds",
+  "year": "2025",
+  "arxiv": "2506.18591",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2506.18591.pdf",
+  "txt": "/home/user/corpus/txt/2506.18591.txt",
+  "chars": 189561
+ },
+ "unifying image counterfactuals and feature attributions with latent space advers": {
+  "title": "Unifying Image Counterfactuals and Feature Attributions with Latent-Space Adversarial Attacks",
+  "year": "2025",
+  "arxiv": "2504.15479",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2504.15479.pdf",
+  "txt": "/home/user/corpus/txt/2504.15479.txt",
+  "chars": 66681
+ },
+ "aim adversarial information masking for faithfulness evaluation of saliency maps": {
+  "title": "AIM: Adversarial Information Masking for Faithfulness Evaluation of Saliency Maps",
+  "year": "2026",
+  "arxiv": "2605.16905",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2605.16905.pdf",
+  "txt": "/home/user/corpus/txt/2605.16905.txt",
+  "chars": 86013
+ },
+ "scope stochastic consensus purification with explanation consistency for adversa": {
+  "title": "SCOPE: STOCHASTIC CONSENSUS PURIFICATION WITH EXPLANATION CONSISTENCY FOR ADVERSARIALLY ROBUST IMAGE CLASSIFICATION",
+  "year": "2026",
+  "arxiv": "",
+  "status": "ok",
+  "via": "openalex_oa_pdf:zenodo.org",
+  "pdf": "/home/user/corpus/pdf/oa_0199.pdf",
+  "txt": "/home/user/corpus/txt/oa_0199.txt",
+  "chars": 101822
+ },
+ "improving attribution through transferable adversarial attacks": {
+  "title": "Improving attribution through transferable adversarial attacks",
+  "year": "2026",
+  "arxiv": "",
+  "status": "blocked",
+  "via": "openalex_oa_pdf:www.sciencedirect.com",
+  "detail": "http403"
+ },
+ "hybrid shap lrp for adversarial debugging in vision transformers a layer wise ex": {
+  "title": "Hybrid SHAP-LRP for Adversarial Debugging in Vision Transformers: A Layer-Wise Explainability Approach",
+  "year": "2025",
+  "arxiv": "",
+  "status": "ok",
+  "via": "openalex_oa_pdf:norma.ncirl.ie",
+  "pdf": "/home/user/corpus/pdf/oa_0201.pdf",
+  "txt": "/home/user/corpus/txt/oa_0201.txt",
+  "chars": 52863
+ },
+ "evaluating concept explanations for cnns under adversarial image transformations": {
+  "title": "Evaluating Concept Explanations for CNNs Under Adversarial Image Transformations",
+  "year": "2024",
+  "arxiv": "",
+  "status": "ok",
+  "via": "openalex_oa_pdf:mauricon.org",
+  "pdf": "/home/user/corpus/pdf/oa_0202.pdf",
+  "txt": "/home/user/corpus/txt/oa_0202.txt",
+  "chars": 38405
+ },
+ "beyond fooling model manipulation under explanation aware training": {
+  "title": "Beyond Fooling: Model Manipulation Under Explanation-aware Training",
+  "year": "2026",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
+ },
+ "towards interpretable deep neural networks by leveraging adversarial examples": {
+  "title": "Towards Interpretable Deep Neural Networks by Leveraging Adversarial Examples",
+  "year": "2017",
+  "arxiv": "1708.05493",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/1708.05493.pdf",
+  "txt": "/home/user/corpus/txt/1708.05493.txt",
+  "chars": 89841
+ },
+ "the effectiveness of feature attribution methods and its correlation with automa": {
+  "title": "The effectiveness of feature attribution methods and its correlation with automatic evaluation scores",
+  "year": "2021",
+  "arxiv": "2105.14944",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2105.14944.pdf",
+  "txt": "/home/user/corpus/txt/2105.14944.txt",
+  "chars": 99550
+ },
+ "transferable adversarial attack based on integrated gradients": {
+  "title": "Transferable Adversarial Attack based on Integrated Gradients",
+  "year": "2022",
+  "arxiv": "2205.13152",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2205.13152.pdf",
+  "txt": "/home/user/corpus/txt/2205.13152.txt",
+  "chars": 95709
+ },
+ "interpreting adversarial examples by activation promotion and suppression": {
+  "title": "Interpreting Adversarial Examples by Activation Promotion and Suppression",
+  "year": "2019",
+  "arxiv": "1904.02057",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/1904.02057.pdf",
+  "txt": "/home/user/corpus/txt/1904.02057.txt",
+  "chars": 83116
+ },
+ "robust models are more interpretable because attributions look normal": {
+  "title": "Robust Models Are More Interpretable Because Attributions Look Normal",
+  "year": "2022",
+  "arxiv": "2103.11257",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2103.11257.pdf",
+  "txt": "/home/user/corpus/txt/2103.11257.txt",
+  "chars": 84492
+ },
+ "debiased cam to mitigate image perturbations with faithful visual explanations o": {
+  "title": "Debiased-CAM to mitigate image perturbations with faithful visual explanations of machine learning",
+  "year": "2022",
+  "arxiv": "2012.05567",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2012.05567.pdf",
+  "txt": "/home/user/corpus/txt/2012.05567.txt",
+  "chars": 209002
+ },
+ "improving interpretability in medical imaging diagnosis using adversarial traini": {
+  "title": "Improving Interpretability in Medical Imaging Diagnosis using Adversarial Training",
+  "year": "2020",
+  "arxiv": "2012.01166",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2012.01166.pdf",
+  "txt": "/home/user/corpus/txt/2012.01166.txt",
+  "chars": 41824
+ },
+ "hardening interpretable deep learning systems investigating adversarial threats ": {
+  "title": "Hardening Interpretable Deep Learning Systems: Investigating Adversarial Threats and Defenses",
+  "year": "2023",
+  "arxiv": "2211.15926",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2211.15926.pdf",
+  "txt": "/home/user/corpus/txt/2211.15926.txt",
+  "chars": 107898
+ },
+ "enhanced regularizers for attributional robustness": {
+  "title": "Enhanced Regularizers for Attributional Robustness",
+  "year": "2021",
+  "arxiv": "2012.14395",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2012.14395.pdf",
+  "txt": "/home/user/corpus/txt/2012.14395.txt",
+  "chars": 77858
+ },
+ "when can you trust your explanations a robustness analysis on feature importance": {
+  "title": "When Can You Trust Your Explanations? A Robustness Analysis on Feature Importances",
+  "year": "2025",
+  "arxiv": "2406.14349",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2406.14349.pdf",
+  "txt": "/home/user/corpus/txt/2406.14349.txt",
+  "chars": 70735
+ },
+ "structured gradient based interpretations via norm regularized adversarial train": {
+  "title": "Structured Gradient-Based Interpretations via Norm-Regularized Adversarial Training",
+  "year": "2024",
+  "arxiv": "2404.04647",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2404.04647.pdf",
+  "txt": "/home/user/corpus/txt/2404.04647.txt",
+  "chars": 95134
+ },
+ "expected grad cam towards gradient faithfulness": {
+  "title": "Expected Grad-CAM: Towards gradient faithfulness",
+  "year": "2024",
+  "arxiv": "2406.01274",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2406.01274.pdf",
+  "txt": "/home/user/corpus/txt/2406.01274.txt",
+  "chars": 87879
+ },
+ "exploiting the relationship between kendall s rank correlation and cosine simila": {
+  "title": "Exploiting the Relationship Between Kendall's Rank Correlation and Cosine Similarity for Attribution Protection",
+  "year": "2022",
+  "arxiv": "2205.07279",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2205.07279.pdf",
+  "txt": "/home/user/corpus/txt/2205.07279.txt",
+  "chars": 72033
+ },
+ "on smoothed explanations quality and robustness": {
+  "title": "On Smoothed Explanations: Quality and Robustness",
+  "year": "2022",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
+ },
+ "wsam visual explanations from style augmentation as adversarial attacker and the": {
+  "title": "WSAM: Visual Explanations from Style Augmentation as Adversarial Attacker and Their Influence in Image Classification",
+  "year": "2023",
+  "arxiv": "2308.14995",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2308.14995.pdf",
+  "txt": "/home/user/corpus/txt/2308.14995.txt",
+  "chars": 52219
+ },
+ "algebraic adversarial attacks on integrated gradients": {
+  "title": "Algebraic Adversarial Attacks on Integrated Gradients",
+  "year": "2024",
+  "arxiv": "2407.16233",
+  "status": "ok",
+  "via": "arxiv",
+  "arxiv_match": [
+   1.0,
+   "Algebraic Adversarial Attacks on Integrated Gradients"
+  ],
+  "pdf": "/home/user/corpus/pdf/2407.16233.pdf",
+  "txt": "/home/user/corpus/txt/2407.16233.txt",
+  "chars": 36830
+ },
+ "explaining the saliency map sparsity of adversarially trained neural networks": {
+  "title": "Explaining the Saliency Map Sparsity of Adversarially-Trained Neural Networks",
+  "year": "2026",
+  "arxiv": "2610.10666",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2610.10666.pdf",
+  "txt": "/home/user/corpus/txt/2610.10666.txt",
+  "chars": 181634
+ },
+ "microbial genetic algorithm based black box attack against interpretable deep le": {
+  "title": "Microbial Genetic Algorithm-based Black-box Attack against Interpretable Deep Learning Systems",
+  "year": "2023",
+  "arxiv": "2307.06496",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2307.06496.pdf",
+  "txt": "/home/user/corpus/txt/2307.06496.txt",
+  "chars": 100362
+ },
+ "denoising by decorated noise an interpretability based framework for adversarial": {
+  "title": "Denoising by Decorated Noise: An Interpretability-Based Framework for Adversarial Example Detection",
+  "year": "2023",
+  "arxiv": "",
+  "status": "blocked",
+  "via": "openalex_oa_pdf:downloads.hindawi.com",
+  "detail": "http403"
+ },
+ "towards robust explainability of deep neural networks against attribution attack": {
+  "title": "Towards robust explainability of deep neural networks against attribution attacks",
+  "year": "2024",
+  "arxiv": "",
+  "status": "blocked",
+  "via": "openalex_oa_pdf:dr.ntu.edu.sg",
+  "detail": "http405"
+ },
+ "a vulnerability of attribution methods using pre softmax scores": {
+  "title": "A Vulnerability of Attribution Methods Using Pre-Softmax Scores",
+  "year": "2023",
+  "arxiv": "2307.03305",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2307.03305.pdf",
+  "txt": "/home/user/corpus/txt/2307.03305.txt",
+  "chars": 23070
+ },
+ "adversarial probing of fragility in integrated gradients attributions": {
+  "title": "Adversarial Probing of Fragility in Integrated Gradients Attributions",
+  "year": "2026",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
+ },
+ "improving the adversarial robustness and interpretability of deep neural network": {
+  "title": "Improving the Adversarial Robustness and Interpretability of Deep Neural Networks by Regularizing Their Input Gradients",
+  "year": "2018",
+  "arxiv": "1711.09404",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/1711.09404.pdf",
+  "txt": "/home/user/corpus/txt/1711.09404.txt",
+  "chars": 54421
+ },
+ "benchmarking and survey of explanation methods for black box models": {
+  "title": "Benchmarking and survey of explanation methods for black box models",
+  "year": "2023",
+  "arxiv": "2102.13076",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2102.13076.pdf",
+  "txt": "/home/user/corpus/txt/2102.13076.txt",
+  "chars": 159577
+ },
+ "benchmarking attribution methods with relative feature importance": {
+  "title": "Benchmarking Attribution Methods with Relative Feature Importance",
+  "year": "2019",
+  "arxiv": "1907.09701",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/1907.09701.pdf",
+  "txt": "/home/user/corpus/txt/1907.09701.txt",
+  "chars": 58262
+ },
+ "when explanations lie why many modified bp attributions fail": {
+  "title": "When Explanations Lie: Why Many Modified BP Attributions Fail",
+  "year": "2019",
+  "arxiv": "1912.09818",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/1912.09818.pdf",
+  "txt": "/home/user/corpus/txt/1912.09818.txt",
+  "chars": 181238
+ },
+ "rethinking stability for attribution based explanations": {
+  "title": "Rethinking Stability for Attribution-based Explanations",
+  "year": "2022",
+  "arxiv": "2203.06877",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2203.06877.pdf",
+  "txt": "/home/user/corpus/txt/2203.06877.txt",
+  "chars": 39637
+ },
+ "exploring counterfactual explanations through the lens of adversarial examples a": {
+  "title": "Exploring Counterfactual Explanations Through the Lens of Adversarial Examples: A Theoretical and Empirical Analysis",
+  "year": "2022",
+  "arxiv": "2106.09992",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2106.09992.pdf",
+  "txt": "/home/user/corpus/txt/2106.09992.txt",
+  "chars": 101384
+ },
+ "cameras enhanced resolution and sanity preserving class activation mapping for i": {
+  "title": "CAMERAS: Enhanced Resolution And Sanity preserving Class Activation Mapping for image saliency",
+  "year": "2021",
+  "arxiv": "2106.10649",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2106.10649.pdf",
+  "txt": "/home/user/corpus/txt/2106.10649.txt",
+  "chars": 59879
+ },
+ "opti cam optimizing saliency maps for interpretability": {
+  "title": "Opti-CAM: Optimizing saliency maps for interpretability",
+  "year": "2024",
+  "arxiv": "2301.07002",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2301.07002.pdf",
+  "txt": "/home/user/corpus/txt/2301.07002.txt",
+  "chars": 124443
+ },
+ "attack agnostic adversarial detection on medical data using explainable machine ": {
+  "title": "Attack-agnostic Adversarial Detection on Medical Data Using Explainable Machine Learning",
+  "year": "2021",
+  "arxiv": "2105.01959",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2105.01959.pdf",
+  "txt": "/home/user/corpus/txt/2105.01959.txt",
+  "chars": 50807
+ },
+ "explainable ai and susceptibility to adversarial attacks a case study in classif": {
+  "title": "Explainable AI and susceptibility to adversarial attacks: a case study in classification of breast ultrasound images",
+  "year": "2021",
+  "arxiv": "2108.04345",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2108.04345.pdf",
+  "txt": "/home/user/corpus/txt/2108.04345.txt",
+  "chars": 28421
+ },
+ "fimap feature importance by minimal adversarial perturbation": {
+  "title": "FIMAP: Feature Importance by Minimal Adversarial Perturbation",
+  "year": "2021",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
+ },
+ "explainability driven defense grad cam guided model refinement against adversari": {
+  "title": "Explainability-Driven Defense: Grad-CAM-Guided Model Refinement Against Adversarial Threats",
+  "year": "2025",
+  "arxiv": "",
+  "status": "ok",
+  "via": "openalex_oa_pdf:ojs.aaai.org",
+  "pdf": "/home/user/corpus/pdf/oa_0237.pdf",
+  "txt": "/home/user/corpus/txt/oa_0237.txt",
+  "chars": 61781
+ },
+ "rethinking robustness of model attributions": {
+  "title": "Rethinking Robustness of Model Attributions",
+  "year": "2024",
+  "arxiv": "2312.10534",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2312.10534.pdf",
+  "txt": "/home/user/corpus/txt/2312.10534.txt",
+  "chars": 296485
+ },
+ "saliency maps give a false sense of explanability to image classifiers an empiri": {
+  "title": "Saliency Maps Give a False Sense of Explanability to Image Classifiers: An Empirical Evaluation across Methods and Metrics",
+  "year": "2025",
+  "arxiv": "",
+  "status": "ok",
+  "via": "openalex_oa_pdf:raw.githubusercontent.com",
+  "pdf": "/home/user/corpus/pdf/oa_0239.pdf",
+  "txt": "/home/user/corpus/txt/oa_0239.txt",
+  "chars": 66364
+ },
+ "unsupervised detection of adversarial examples with model explanations": {
+  "title": "Unsupervised Detection of Adversarial Examples with Model Explanations",
+  "year": "2021",
+  "arxiv": "2107.10480",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2107.10480.pdf",
+  "txt": "/home/user/corpus/txt/2107.10480.txt",
+  "chars": 39980
+ },
+ "moreaugrad sparse and robust interpretation of neural networks via moreau envelo": {
+  "title": "MoreauGrad: Sparse and Robust Interpretation of Neural Networks via Moreau Envelope",
+  "year": "2023",
+  "arxiv": "2302.05294",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2302.05294.pdf",
+  "txt": "/home/user/corpus/txt/2302.05294.txt",
+  "chars": 63625
+ },
+ "towards gradient based saliency consensus training for adversarial robustness": {
+  "title": "Towards Gradient-Based Saliency Consensus Training for Adversarial Robustness",
+  "year": "2022",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
+ },
+ "gse group wise sparse and explainable adversarial attacks": {
+  "title": "GSE: Group-wise Sparse and Explainable Adversarial Attacks",
+  "year": "2025",
+  "arxiv": "2311.17434",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2311.17434.pdf",
+  "txt": "/home/user/corpus/txt/2311.17434.txt",
+  "chars": 72572
+ },
+ "certified ell 2 attribution robustness via uniformly smoothed attributions": {
+  "title": "Certified $\\ell_2$ Attribution Robustness via Uniformly Smoothed Attributions",
+  "year": "2024",
+  "arxiv": "2405.06361",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2405.06361.pdf",
+  "txt": "/home/user/corpus/txt/2405.06361.txt",
+  "chars": 79846
+ },
+ "assessing the reliability of visual explanations of deep models with adversarial": {
+  "title": "Assessing the Reliability of Visual Explanations of Deep Models with Adversarial Perturbations",
+  "year": "2020",
+  "arxiv": "2004.10824",
+  "status": "ok",
+  "via": "arxiv",
+  "pdf": "/home/user/corpus/pdf/2004.10824.pdf",
+  "txt": "/home/user/corpus/txt/2004.10824.txt",
+  "chars": 56881
+ },
+ "explanation based adversarial detection with noise reduction": {
+  "title": "Explanation-based Adversarial Detection with Noise Reduction",
+  "year": "2024",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
+ },
+ "radar mix how to uncover adversarial attacks in medical image analysis through e": {
+  "title": "RADAR-MIX: How to Uncover Adversarial Attacks in Medical Image Analysis through Explainability",
+  "year": "2024",
+  "arxiv": "",
+  "status": "no_open_pdf",
+  "via": "",
+  "detail": ""
  }
 }

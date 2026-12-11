@@ -9,3 +9,7 @@ lime
 shap
 python-pptx
 pytest
+opencv-python-headless
+torchattacks
+zennit
+tqdm
