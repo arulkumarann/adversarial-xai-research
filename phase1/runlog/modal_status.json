@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 16:10:55",
+ "updated": "2026-12-12 16:19:26",
  "calls": {
   "smoke": {
    "finished": true,
@@ -16,57 +16,57 @@
  },
  "models": {
   "resnet50": {
-   "shards_on_volume": 460,
+   "shards_on_volume": 584,
    "heartbeat": {
-    "time": "2026-12-12 15:42:05",
-    "shards": 444,
-    "hf": "HF: uploaded 52 shards (0 still queued)"
+    "time": "2026-12-12 16:14:38",
+    "shards": 532,
+    "hf": "HF: uploaded 89 shards (0 still queued)"
    }
   },
   "densenet121": {
-   "shards_on_volume": 455,
+   "shards_on_volume": 584,
    "heartbeat": {
-    "time": "2026-12-12 15:42:51",
-    "shards": 444,
-    "hf": "HF: uploaded 52 shards (0 still queued)"
+    "time": "2026-12-12 16:14:29",
+    "shards": 531,
+    "hf": "HF: uploaded 87 shards (0 still queued)"
    }
   },
   "efficientnet_b0": {
-   "shards_on_volume": 500,
+   "shards_on_volume": 589,
    "heartbeat": {
-    "time": "2026-12-12 15:39:25",
-    "shards": 444,
-    "hf": "HF: uploaded 14 shards (0 still queued)"
+    "time": "2026-12-12 16:14:29",
+    "shards": 584,
+    "hf": "HF: uploaded 140 shards (0 still queued)"
    }
   },
   "vit_b_16": {
-   "shards_on_volume": 449,
+   "shards_on_volume": 478,
    "heartbeat": {
-    "time": "2026-12-12 16:08:05",
-    "shards": 444,
-    "hf": "HF: uploaded 18 shards (0 still queued)"
+    "time": "2026-12-12 16:14:21",
+    "shards": 455,
+    "hf": "HF: uploaded 11 shards (0 still queued)"
    }
   },
   "vgg16": {
-   "shards_on_volume": 453,
+   "shards_on_volume": 539,
    "heartbeat": {
-    "time": "2026-12-12 15:48:57",
-    "shards": 444,
-    "hf": "HF: uploaded 39 shards (0 still queued)"
+    "time": "2026-12-12 16:14:28",
+    "shards": 505,
+    "hf": "HF: uploaded 61 shards (0 still queued)"
    }
   }
  },
- "hf_shards_total": 2220,
+ "hf_shards_total": 2608,
  "hf_per_group": {
-  "cifar10/densenet121/cheap": 140,
+  "cifar10/densenet121/cheap": 227,
   "cifar10/densenet121/expensive": 12,
-  "cifar10/efficientnet_b0/cheap": 140,
+  "cifar10/efficientnet_b0/cheap": 280,
   "cifar10/efficientnet_b0/expensive": 12,
-  "cifar10/resnet50/cheap": 140,
+  "cifar10/resnet50/cheap": 229,
   "cifar10/resnet50/expensive": 12,
-  "cifar10/vgg16/cheap": 140,
+  "cifar10/vgg16/cheap": 201,
   "cifar10/vgg16/expensive": 12,
-  "cifar10/vit_b_16/cheap": 140,
+  "cifar10/vit_b_16/cheap": 151,
   "cifar10/vit_b_16/expensive": 12,
   "imagenet/densenet121/cheap": 280,
   "imagenet/densenet121/expensive": 12,
