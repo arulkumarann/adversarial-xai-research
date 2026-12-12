@@ -82,6 +82,9 @@ def main():
             run(["git", "-C", str(repo), "commit", "-q", "-m", f"Run status: {len(have)} shards verified ({status['updated']})"])
             p = run(["git", "-C", str(repo), "push", "-q", "origin", "adversarial-xai-benchmark-v2"])
             if p.returncode: print("TICK: git push failed:", p.stderr[-200:])
+    hf = run(["/home/user/venv/bin/python", str(repo / "phase1/tools/hf_upload.py"), "incremental", "--data", str(data), "--dest", "phase1_run2"])
+    hf_msg = (hf.stdout.strip().splitlines() or [""])[-1] if hf.returncode == 0 else "HF UPLOAD FAILED: " + (hf.stderr.strip().splitlines() or ["?"])[-1][:160]
+    print("TICK:", hf_msg)
     print(f"TICK: vm={probe['n']} local={len(have)} new={new_shards} bad={bad} changed={changed} drive={status['vm_drive_sync_tail'][-1:] } stages={len(probe['done'])}")
     raise SystemExit(1 if bad else 0)
 
