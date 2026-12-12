@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 14:04:43",
+ "updated": "2026-12-12 14:12:41",
  "calls": {
   "smoke": {
    "finished": true,
@@ -16,7 +16,7 @@
  },
  "models": {
   "resnet50": {
-   "shards_on_volume": 140,
+   "shards_on_volume": 202,
    "heartbeat": {
     "time": "2026-12-12 13:37:50",
     "shards": 140,
@@ -24,7 +24,7 @@
    }
   },
   "densenet121": {
-   "shards_on_volume": 140,
+   "shards_on_volume": 200,
    "heartbeat": {
     "time": "2026-12-12 13:38:04",
     "shards": 140,
@@ -32,7 +32,7 @@
    }
   },
   "efficientnet_b0": {
-   "shards_on_volume": 140,
+   "shards_on_volume": 280,
    "heartbeat": {
     "time": "2026-12-12 13:35:15",
     "shards": 140,
@@ -40,7 +40,7 @@
    }
   },
   "vit_b_16": {
-   "shards_on_volume": 140,
+   "shards_on_volume": 150,
    "heartbeat": {
     "time": "2026-12-12 14:04:07",
     "shards": 140,
@@ -48,7 +48,7 @@
    }
   },
   "vgg16": {
-   "shards_on_volume": 140,
+   "shards_on_volume": 178,
    "heartbeat": {
     "time": "2026-12-12 13:45:50",
     "shards": 140,
