@@ -1,0 +1,4 @@
+DONE_A_densenet121
+DONE_A_efficientnet_b0
+DONE_A_resnet50
+DONE_A_vit_b_16

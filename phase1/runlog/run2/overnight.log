@@ -1,0 +1,5 @@
+2026-12-12 08:24:29 == stage A: ImageNet cheap tier, N=50
+2026-12-12 08:35:29 == A done resnet50
+2026-12-12 08:45:46 == A done densenet121
+2026-12-12 08:51:43 == A done efficientnet_b0
+2026-12-12 09:38:06 == A done vit_b_16

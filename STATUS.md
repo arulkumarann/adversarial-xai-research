@@ -1,24 +1,29 @@
-# Project status - checkpoint 2026-12-12 05:20
+# Project status - STOPPED checkpoint 2026-12-12 09:45 (resume only when told to)
 
-## What exists and where
-| Item | State | Where |
+No Colab session is running, no timer is scheduled, no compute units are being used.
+
+## What exists, and where it is backed up
+| Item | State | Backups |
 |---|---|---|
-| Phase 0 literature survey (354 papers, 288 full texts, 165 hand-annotated) | done | GitHub `literature/`; corpus (PDFs/text) in container + Drive |
-| Phase 1 code (5 models, 11 attacks + sweeps, 6 explainers + LIME/SHAP, resumable recorder) | done, pilot-tested | GitHub `advxai/`, `phase1/` |
-| Phase 1 data: ImageNet, 50 images, ResNet-50 / DenseNet-121 / EfficientNet-B0, 27 attack settings, all cheap explainers | done, checksum-verified (3 x 140 shards, 1.2 GB) | container `/home/user/phase1_data`; Drive (copied 2026-12-11 evening) |
-| Result tables for those three models | done | GitHub `phase1/results_n50/` |
-| ViT-B/16, VGG-16, CIFAR-10 (all models), LIME/SHAP | **NOT done: lost** when the Colab sessions ended overnight | - |
+| Phase 0 literature survey (354 papers, 288 full texts, 165 hand-annotated) | done | GitHub `literature/`; PDFs + text in Hugging Face `phase0_literature/` (576 files) |
+| Phase 1 code (5 models, 11 attacks + sweeps, 6 explainers + LIME/SHAP, resumable recorder, sync tools) | done, tested | GitHub `advxai/`, `phase1/` |
+| Run 1 data (ImageNet, 50 imgs, ResNet-50 / DenseNet-121 / EfficientNet-B0; the ViT/VGG part was lost) | done | container `/home/user/phase1_data`; Hugging Face `phase1_run1/` (436 files); tables in `phase1/results_n50/` |
+| **Run 2 data** (ImageNet, 50 imgs, 27 attack settings, all cheap explainers): ResNet-50 140/140, DenseNet-121 140/140, EfficientNet-B0 140/140, ViT-B/16 140/140, **VGG-16 36/140 (partial)** | 596 shards, every SHA-256 verified | container `/home/user/phase1_data_run2`; Hugging Face `phase1_run2/` (596 shards, 0 missing, checked against the manifest) |
+| Run 2 logs, run info, stage markers | saved | `phase1/runlog/run2/` (GitHub) and Hugging Face `phase1_run2/_extras/` |
+| Run 2 result tables | NOT generated yet (run `phase1/summarise.py` on the run 2 data) | - |
 
-## What happened
-The overnight run was cut off at about 21:20 on 2026-12-11: the working session went idle, the container restarted, and both Colab
-sessions (GPU run and Drive session) were gone. Nothing was recoverable from the Colab machine. No Colab session is running now.
+Hugging Face dataset: `arulkumarann/adversarial-xai-data` (private). Google Drive is not used (decision 2026-12-12).
 
-## To do (in order)
-1. Start a new Colab T4 session; run `phase1/overnight.sh` with the three finished ImageNet models skipped (restore their shards
-   or recompute, ~25 min). Re-run needed: ViT-B/16, VGG-16 (ImageNet), then CIFAR-10 fine-tune + all five models, then LIME/SHAP.
-2. Keep the session alive and pull each finished model (`phase1/tools/autopull.py`); do NOT leave the working session idle.
-3. Re-approve Drive once, then `phase1/tools/drive_sync.py` to copy `phase1_data/` and the corpus.
-4. Extend images: ImageNet and CIFAR-10 to 250 per model, LIME/SHAP to 30 (ImageNet) / 10 (CIFAR-10) (`phase1/extend.sh`).
-5. Fix in code: make `overnight.sh` take the model list as a variable; add a time-boxed status checker.
-6. Phase 2 (metrics): after step 1-4, test Deletion/Insertion, localisation and displacement metrics on the stored data.
-7. Open items for you: the MDPI paper (give the PDF), patch-attack choice confirmed (adversarial patch), Phase 2/3 sizing.
+## NOT done yet
+- ImageNet VGG-16 (104 of 140 shards), CIFAR-10 fine-tuning and all CIFAR-10 runs, LIME/SHAP (expensive tier),
+  and the extensions to 250 images (stages C, B, A2, C2, A3, C3, B2, BC in `phase1/overnight.sh` and `phase1/extend.sh`).
+- Phase 2 (metrics study) and Phase 3 (defences + Recovery Score).
+
+## How to resume (when told to)
+1. New Colab T4 session; clone the repo branch `adversarial-xai-benchmark-v2`; install requirements.
+2. Restore the finished shards onto the VM so they are skipped: from Hugging Face `phase1_run2/` (or the container copy). A small restore
+   script is still to be written; without it the finished part is simply recomputed (about 1 hour of GPU).
+3. Run `phase1/overnight.sh` (resumable) and the extension `phase1/extend.sh`.
+4. Restart the 5-minute checkpoint (`phase1/tools/tick.py`, scheduled with a self-rescheduling timer) so every new shard is pulled,
+   verified, uploaded to Hugging Face and the status pushed to GitHub.
+5. Lessons learned: the working session must never be left idle with a run in progress; copy off the VM every 5 minutes, not per model.

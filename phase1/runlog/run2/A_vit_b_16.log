@@ -1,0 +1,137 @@
+Downloading: "https://download.pytorch.org/models/vit_b_16-c867db91.pth" to /root/.cache/torch/hub/checkpoints/vit_b_16-c867db91.pth
+  0%|          | 0.00/330M [00:00<?, ?B/s]  3%|▎         | 11.0M/330M [00:00<00:02, 115MB/s]  9%|▉         | 30.0M/330M [00:00<00:01, 164MB/s] 15%|█▍        | 48.4M/330M [00:00<00:01, 177MB/s] 20%|██        | 66.6M/330M [00:00<00:01, 182MB/s] 26%|██▌       | 85.2M/330M [00:00<00:01, 187MB/s] 31%|███▏      | 104M/330M [00:00<00:01, 188MB/s]  37%|███▋      | 122M/330M [00:00<00:01, 172MB/s] 42%|████▏     | 140M/330M [00:00<00:01, 178MB/s] 48%|████▊     | 158M/330M [00:00<00:01, 180MB/s] 54%|█████▍    | 178M/330M [00:01<00:00, 188MB/s] 59%|█████▉    | 196M/330M [00:01<00:00, 186MB/s] 65%|██████▌   | 216M/330M [00:01<00:00, 194MB/s] 71%|███████▏  | 236M/330M [00:01<00:00, 198MB/s] 77%|███████▋  | 255M/330M [00:01<00:00, 189MB/s] 83%|████████▎ | 273M/330M [00:01<00:00, 166MB/s] 88%|████████▊ | 290M/330M [00:01<00:00, 145MB/s] 92%|█████████▏| 304M/330M [00:01<00:00, 128MB/s] 96%|█████████▌| 317M/330M [00:02<00:00, 130MB/s]100%|██████████| 330M/330M [00:02<00:00, 163MB/s]
+08:52:25 imagenet/vit_b_16 chunk 0 noise_8: 0/10 fooled, 22.0s
+08:52:48 imagenet/vit_b_16 chunk 0 fgsm_8: 4/10 fooled, 22.3s
+08:53:14 imagenet/vit_b_16 chunk 0 bim_8: 10/10 fooled, 26.3s
+08:53:41 imagenet/vit_b_16 chunk 0 pgd_8: 10/10 fooled, 27.0s
+08:54:45 imagenet/vit_b_16 chunk 0 jsma: 8/10 fooled, 64.4s
+08:55:19 imagenet/vit_b_16 chunk 0 latent_8: 8/10 fooled, 33.2s
+08:55:47 imagenet/vit_b_16 chunk 0 aa_8: 10/10 fooled, 28.7s
+08:56:15 imagenet/vit_b_16 chunk 0 aa_4: 10/10 fooled, 28.1s
+08:57:33 imagenet/vit_b_16 chunk 0 patch_5: 10/10 fooled, 77.7s
+08:58:51 imagenet/vit_b_16 chunk 0 patch_10: 10/10 fooled, 77.7s
+08:59:25 imagenet/vit_b_16 chunk 0 expl_8: 0/10 fooled, 34.0s
+08:59:27 imagenet/vit_b_16 chunk 0 fgsm_1: 2/10 fooled, 1.7s
+08:59:34 imagenet/vit_b_16 chunk 0 bim_1: 8/10 fooled, 6.9s
+08:59:41 imagenet/vit_b_16 chunk 0 pgd_1: 6/10 fooled, 7.0s
+08:59:53 imagenet/vit_b_16 chunk 0 latent_1: 0/10 fooled, 12.8s
+08:59:55 imagenet/vit_b_16 chunk 0 fgsm_2: 3/10 fooled, 1.8s
+09:00:02 imagenet/vit_b_16 chunk 0 bim_2: 9/10 fooled, 6.9s
+09:00:09 imagenet/vit_b_16 chunk 0 pgd_2: 9/10 fooled, 6.9s
+09:00:22 imagenet/vit_b_16 chunk 0 latent_2: 2/10 fooled, 12.8s
+09:00:23 imagenet/vit_b_16 chunk 0 fgsm_4: 4/10 fooled, 1.7s
+09:00:30 imagenet/vit_b_16 chunk 0 bim_4: 10/10 fooled, 6.9s
+09:00:37 imagenet/vit_b_16 chunk 0 pgd_4: 9/10 fooled, 7.0s
+09:00:50 imagenet/vit_b_16 chunk 0 latent_4: 4/10 fooled, 12.7s
+09:00:52 imagenet/vit_b_16 chunk 0 fgsm_16: 4/10 fooled, 1.7s
+09:00:59 imagenet/vit_b_16 chunk 0 bim_16: 10/10 fooled, 7.1s
+09:01:06 imagenet/vit_b_16 chunk 0 pgd_16: 10/10 fooled, 7.0s
+09:01:19 imagenet/vit_b_16 chunk 0 latent_16: 10/10 fooled, 12.7s
+09:01:51 imagenet/vit_b_16 chunk 1 noise_8: 0/10 fooled, 21.6s
+09:02:13 imagenet/vit_b_16 chunk 1 fgsm_8: 7/10 fooled, 22.0s
+09:02:40 imagenet/vit_b_16 chunk 1 bim_8: 10/10 fooled, 27.2s
+09:03:07 imagenet/vit_b_16 chunk 1 pgd_8: 10/10 fooled, 27.2s
+09:04:03 imagenet/vit_b_16 chunk 1 jsma: 8/10 fooled, 56.2s
+09:04:36 imagenet/vit_b_16 chunk 1 latent_8: 8/10 fooled, 32.9s
+09:05:04 imagenet/vit_b_16 chunk 1 aa_8: 10/10 fooled, 28.2s
+09:05:32 imagenet/vit_b_16 chunk 1 aa_4: 10/10 fooled, 28.0s
+09:06:50 imagenet/vit_b_16 chunk 1 patch_5: 10/10 fooled, 77.6s
+09:08:08 imagenet/vit_b_16 chunk 1 patch_10: 10/10 fooled, 77.7s
+09:08:42 imagenet/vit_b_16 chunk 1 expl_8: 0/10 fooled, 33.7s
+09:08:43 imagenet/vit_b_16 chunk 1 fgsm_1: 2/10 fooled, 1.7s
+09:08:50 imagenet/vit_b_16 chunk 1 bim_1: 3/10 fooled, 6.9s
+09:08:57 imagenet/vit_b_16 chunk 1 pgd_1: 3/10 fooled, 7.0s
+09:09:10 imagenet/vit_b_16 chunk 1 latent_1: 0/10 fooled, 12.7s
+09:09:12 imagenet/vit_b_16 chunk 1 fgsm_2: 2/10 fooled, 1.8s
+09:09:19 imagenet/vit_b_16 chunk 1 bim_2: 7/10 fooled, 6.9s
+09:09:26 imagenet/vit_b_16 chunk 1 pgd_2: 8/10 fooled, 7.0s
+09:09:38 imagenet/vit_b_16 chunk 1 latent_2: 0/10 fooled, 12.8s
+09:09:40 imagenet/vit_b_16 chunk 1 fgsm_4: 4/10 fooled, 1.7s
+09:09:47 imagenet/vit_b_16 chunk 1 bim_4: 9/10 fooled, 6.9s
+09:09:54 imagenet/vit_b_16 chunk 1 pgd_4: 10/10 fooled, 6.9s
+09:10:07 imagenet/vit_b_16 chunk 1 latent_4: 5/10 fooled, 12.7s
+09:10:08 imagenet/vit_b_16 chunk 1 fgsm_16: 8/10 fooled, 1.7s
+09:10:15 imagenet/vit_b_16 chunk 1 bim_16: 10/10 fooled, 7.0s
+09:10:22 imagenet/vit_b_16 chunk 1 pgd_16: 10/10 fooled, 7.0s
+09:10:35 imagenet/vit_b_16 chunk 1 latent_16: 10/10 fooled, 12.7s
+09:11:07 imagenet/vit_b_16 chunk 2 noise_8: 0/10 fooled, 21.6s
+09:11:29 imagenet/vit_b_16 chunk 2 fgsm_8: 5/10 fooled, 22.0s
+09:11:57 imagenet/vit_b_16 chunk 2 bim_8: 10/10 fooled, 27.2s
+09:12:24 imagenet/vit_b_16 chunk 2 pgd_8: 10/10 fooled, 27.2s
+09:13:10 imagenet/vit_b_16 chunk 2 jsma: 10/10 fooled, 45.9s
+09:13:43 imagenet/vit_b_16 chunk 2 latent_8: 8/10 fooled, 33.0s
+09:14:11 imagenet/vit_b_16 chunk 2 aa_8: 10/10 fooled, 28.2s
+09:14:39 imagenet/vit_b_16 chunk 2 aa_4: 10/10 fooled, 28.0s
+09:15:57 imagenet/vit_b_16 chunk 2 patch_5: 10/10 fooled, 77.6s
+09:17:14 imagenet/vit_b_16 chunk 2 patch_10: 10/10 fooled, 77.7s
+09:17:49 imagenet/vit_b_16 chunk 2 expl_8: 0/10 fooled, 34.3s
+09:17:50 imagenet/vit_b_16 chunk 2 fgsm_1: 4/10 fooled, 1.8s
+09:17:57 imagenet/vit_b_16 chunk 2 bim_1: 7/10 fooled, 6.9s
+09:18:04 imagenet/vit_b_16 chunk 2 pgd_1: 6/10 fooled, 6.9s
+09:18:17 imagenet/vit_b_16 chunk 2 latent_1: 0/10 fooled, 12.7s
+09:18:19 imagenet/vit_b_16 chunk 2 fgsm_2: 5/10 fooled, 1.7s
+09:18:26 imagenet/vit_b_16 chunk 2 bim_2: 9/10 fooled, 6.9s
+09:18:32 imagenet/vit_b_16 chunk 2 pgd_2: 8/10 fooled, 6.9s
+09:18:45 imagenet/vit_b_16 chunk 2 latent_2: 0/10 fooled, 12.7s
+09:18:47 imagenet/vit_b_16 chunk 2 fgsm_4: 5/10 fooled, 1.7s
+09:18:54 imagenet/vit_b_16 chunk 2 bim_4: 9/10 fooled, 7.0s
+09:19:01 imagenet/vit_b_16 chunk 2 pgd_4: 10/10 fooled, 7.0s
+09:19:14 imagenet/vit_b_16 chunk 2 latent_4: 3/10 fooled, 12.7s
+09:19:15 imagenet/vit_b_16 chunk 2 fgsm_16: 8/10 fooled, 1.7s
+09:19:22 imagenet/vit_b_16 chunk 2 bim_16: 10/10 fooled, 6.9s
+09:19:29 imagenet/vit_b_16 chunk 2 pgd_16: 10/10 fooled, 7.0s
+09:19:42 imagenet/vit_b_16 chunk 2 latent_16: 9/10 fooled, 12.7s
+09:20:14 imagenet/vit_b_16 chunk 3 noise_8: 0/10 fooled, 21.6s
+09:20:36 imagenet/vit_b_16 chunk 3 fgsm_8: 4/10 fooled, 21.9s
+09:21:03 imagenet/vit_b_16 chunk 3 bim_8: 10/10 fooled, 27.0s
+09:21:30 imagenet/vit_b_16 chunk 3 pgd_8: 10/10 fooled, 27.2s
+09:22:19 imagenet/vit_b_16 chunk 3 jsma: 9/10 fooled, 48.1s
+09:22:51 imagenet/vit_b_16 chunk 3 latent_8: 7/10 fooled, 32.8s
+09:23:19 imagenet/vit_b_16 chunk 3 aa_8: 10/10 fooled, 28.1s
+09:23:47 imagenet/vit_b_16 chunk 3 aa_4: 10/10 fooled, 28.1s
+09:25:05 imagenet/vit_b_16 chunk 3 patch_5: 10/10 fooled, 77.7s
+09:26:23 imagenet/vit_b_16 chunk 3 patch_10: 10/10 fooled, 77.7s
+09:26:57 imagenet/vit_b_16 chunk 3 expl_8: 0/10 fooled, 34.0s
+09:26:59 imagenet/vit_b_16 chunk 3 fgsm_1: 3/10 fooled, 1.7s
+09:27:06 imagenet/vit_b_16 chunk 3 bim_1: 8/10 fooled, 7.0s
+09:27:12 imagenet/vit_b_16 chunk 3 pgd_1: 8/10 fooled, 6.9s
+09:27:25 imagenet/vit_b_16 chunk 3 latent_1: 0/10 fooled, 12.7s
+09:27:27 imagenet/vit_b_16 chunk 3 fgsm_2: 3/10 fooled, 1.7s
+09:27:34 imagenet/vit_b_16 chunk 3 bim_2: 10/10 fooled, 7.0s
+09:27:41 imagenet/vit_b_16 chunk 3 pgd_2: 10/10 fooled, 6.9s
+09:27:53 imagenet/vit_b_16 chunk 3 latent_2: 3/10 fooled, 12.7s
+09:27:55 imagenet/vit_b_16 chunk 3 fgsm_4: 5/10 fooled, 1.7s
+09:28:02 imagenet/vit_b_16 chunk 3 bim_4: 10/10 fooled, 6.9s
+09:28:09 imagenet/vit_b_16 chunk 3 pgd_4: 10/10 fooled, 6.9s
+09:28:22 imagenet/vit_b_16 chunk 3 latent_4: 6/10 fooled, 12.7s
+09:28:23 imagenet/vit_b_16 chunk 3 fgsm_16: 5/10 fooled, 1.8s
+09:28:30 imagenet/vit_b_16 chunk 3 bim_16: 10/10 fooled, 6.9s
+09:28:37 imagenet/vit_b_16 chunk 3 pgd_16: 10/10 fooled, 7.0s
+09:28:50 imagenet/vit_b_16 chunk 3 latent_16: 10/10 fooled, 12.8s
+09:29:22 imagenet/vit_b_16 chunk 4 noise_8: 0/10 fooled, 21.4s
+09:29:44 imagenet/vit_b_16 chunk 4 fgsm_8: 6/10 fooled, 21.9s
+09:30:11 imagenet/vit_b_16 chunk 4 bim_8: 10/10 fooled, 27.0s
+09:30:38 imagenet/vit_b_16 chunk 4 pgd_8: 10/10 fooled, 27.1s
+09:31:33 imagenet/vit_b_16 chunk 4 jsma: 10/10 fooled, 55.0s
+09:32:06 imagenet/vit_b_16 chunk 4 latent_8: 7/10 fooled, 32.7s
+09:32:34 imagenet/vit_b_16 chunk 4 aa_8: 10/10 fooled, 28.1s
+09:33:02 imagenet/vit_b_16 chunk 4 aa_4: 10/10 fooled, 28.1s
+09:34:20 imagenet/vit_b_16 chunk 4 patch_5: 10/10 fooled, 77.7s
+09:35:37 imagenet/vit_b_16 chunk 4 patch_10: 10/10 fooled, 77.6s
+09:36:11 imagenet/vit_b_16 chunk 4 expl_8: 0/10 fooled, 33.9s
+09:36:13 imagenet/vit_b_16 chunk 4 fgsm_1: 3/10 fooled, 1.7s
+09:36:20 imagenet/vit_b_16 chunk 4 bim_1: 8/10 fooled, 7.0s
+09:36:27 imagenet/vit_b_16 chunk 4 pgd_1: 8/10 fooled, 6.9s
+09:36:40 imagenet/vit_b_16 chunk 4 latent_1: 0/10 fooled, 12.7s
+09:36:41 imagenet/vit_b_16 chunk 4 fgsm_2: 5/10 fooled, 1.7s
+09:36:48 imagenet/vit_b_16 chunk 4 bim_2: 9/10 fooled, 7.1s
+09:36:55 imagenet/vit_b_16 chunk 4 pgd_2: 9/10 fooled, 6.9s
+09:37:08 imagenet/vit_b_16 chunk 4 latent_2: 3/10 fooled, 12.7s
+09:37:10 imagenet/vit_b_16 chunk 4 fgsm_4: 5/10 fooled, 1.7s
+09:37:17 imagenet/vit_b_16 chunk 4 bim_4: 10/10 fooled, 6.9s
+09:37:24 imagenet/vit_b_16 chunk 4 pgd_4: 10/10 fooled, 7.0s
+09:37:36 imagenet/vit_b_16 chunk 4 latent_4: 5/10 fooled, 12.7s
+09:37:38 imagenet/vit_b_16 chunk 4 fgsm_16: 6/10 fooled, 1.8s
+09:37:45 imagenet/vit_b_16 chunk 4 bim_16: 10/10 fooled, 6.9s
+09:37:52 imagenet/vit_b_16 chunk 4 pgd_16: 10/10 fooled, 7.0s
+09:38:05 imagenet/vit_b_16 chunk 4 latent_16: 8/10 fooled, 12.8s
