@@ -25,6 +25,11 @@ from pathlib import Path
 
 import modal
 
+try:  # needed at module level: FastAPI resolves the `request: Request` annotation of the web endpoint here
+    from fastapi import Request
+except ImportError:  # not needed on the laptop that only deploys
+    Request = None
+
 APP_NAME = "advxai-phase1"
 HF_REPO = "arulkumarann/adversarial-xai-data"
 RUN_NAME = "phase1_run3"
@@ -202,7 +207,7 @@ state = modal.Dict.from_name("advxai-state", create_if_missing=True)
 
 @app.function(secrets=[control_secret], volumes={"/data": vol}, cpu=0.5, memory=1024, timeout=120)
 @modal.fastapi_endpoint(method="POST")
-def control(body: dict, request: "fastapi.Request"):  # noqa: F821
+def control(body: dict, request: Request):
     import hmac
 
     from fastapi import HTTPException
