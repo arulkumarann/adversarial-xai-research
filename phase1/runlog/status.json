@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-12 09:42:08",
+ "updated": "2026-12-12 09:43:06",
  "session": "p2",
- "shards_on_vm": 591,
- "shards_local_verified": 591,
+ "shards_on_vm": 596,
+ "shards_local_verified": 596,
  "per_group": {
   "imagenet/densenet121/cheap": 140,
   "imagenet/efficientnet_b0/cheap": 140,
   "imagenet/resnet50/cheap": 140,
-  "imagenet/vgg16/cheap": 31,
+  "imagenet/vgg16/cheap": 36,
   "imagenet/vit_b_16/cheap": 140
  },
  "stage_markers": [
