@@ -1,16 +1,24 @@
-# Project status (updated by the working sessions)
+# Project status - checkpoint 2026-12-12 05:20
 
-## Storage state
-- GitHub branch `adversarial-xai-benchmark-v2`: code, small results (CSV/JSON), manifests, the literature survey. Pushed after each step.
-- Google Drive (`My Drive/adversarial-xai-research/`): folders exist; **new copies are PENDING**. A Drive mount needs one approval
-  click per Colab session, and the unattended vault session expired. Needed in the morning: mount Drive in a Colab session and copy
-  `phase1_data/` (shards, ~GBs) and `literature/corpus` (PDFs/text, not in git) into it.
-- Big Phase 1 data: written on the Colab VM (`/content/phase1_out`), pulled every few minutes into the working container
-  (`/home/user/phase1_data`) with SHA-256 verification against `manifest.jsonl`. The working container is temporary.
+## What exists and where
+| Item | State | Where |
+|---|---|---|
+| Phase 0 literature survey (354 papers, 288 full texts, 165 hand-annotated) | done | GitHub `literature/`; corpus (PDFs/text) in container + Drive |
+| Phase 1 code (5 models, 11 attacks + sweeps, 6 explainers + LIME/SHAP, resumable recorder) | done, pilot-tested | GitHub `advxai/`, `phase1/` |
+| Phase 1 data: ImageNet, 50 images, ResNet-50 / DenseNet-121 / EfficientNet-B0, 27 attack settings, all cheap explainers | done, checksum-verified (3 x 140 shards, 1.2 GB) | container `/home/user/phase1_data`; Drive (copied 2026-12-11 evening) |
+| Result tables for those three models | done | GitHub `phase1/results_n50/` |
+| ViT-B/16, VGG-16, CIFAR-10 (all models), LIME/SHAP | **NOT done: lost** when the Colab sessions ended overnight | - |
 
-## Phase log
-- **Phase 0 (literature survey): done.** `literature/SURVEY.md`, `papers.csv` (354 papers: 288 full texts, 165 hand-annotated), `papers.html`.
-  Not read: the MDPI paper from the meeting notes (publisher refuses programmatic access) and paywalled papers (ACM/IEEE/ScienceDirect).
-- **Phase 1 (attacks x models x datasets, recorded): running on Colab.** Code in `advxai/` (zoo, attacks2, explain2, data2, record) and `phase1/`.
-  Stages in `phase1/overnight.sh` (breadth first): A ImageNet cheap N=50 -> C CIFAR-10 fine-tune + cheap N=50 -> B ImageNet LIME/SHAP N=10 ->
-  A2/C2/A3 extensions (N=100, 250). Resumable: re-run the script on a new Colab session to continue.
+## What happened
+The overnight run was cut off at about 21:20 on 2026-12-11: the working session went idle, the container restarted, and both Colab
+sessions (GPU run and Drive session) were gone. Nothing was recoverable from the Colab machine. No Colab session is running now.
+
+## To do (in order)
+1. Start a new Colab T4 session; run `phase1/overnight.sh` with the three finished ImageNet models skipped (restore their shards
+   or recompute, ~25 min). Re-run needed: ViT-B/16, VGG-16 (ImageNet), then CIFAR-10 fine-tune + all five models, then LIME/SHAP.
+2. Keep the session alive and pull each finished model (`phase1/tools/autopull.py`); do NOT leave the working session idle.
+3. Re-approve Drive once, then `phase1/tools/drive_sync.py` to copy `phase1_data/` and the corpus.
+4. Extend images: ImageNet and CIFAR-10 to 250 per model, LIME/SHAP to 30 (ImageNet) / 10 (CIFAR-10) (`phase1/extend.sh`).
+5. Fix in code: make `overnight.sh` take the model list as a variable; add a time-boxed status checker.
+6. Phase 2 (metrics): after step 1-4, test Deletion/Insertion, localisation and displacement metrics on the stored data.
+7. Open items for you: the MDPI paper (give the PDF), patch-attack choice confirmed (adversarial patch), Phase 2/3 sizing.
