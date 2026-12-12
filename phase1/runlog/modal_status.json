@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 15:00:49",
+ "updated": "2026-12-12 15:03:47",
  "calls": {
   "smoke": {
    "finished": true,
@@ -40,7 +40,7 @@
    }
   },
   "vit_b_16": {
-   "shards_on_volume": 288,
+   "shards_on_volume": 290,
    "heartbeat": {
     "time": "2026-12-12 14:59:43",
     "shards": 288,
@@ -48,15 +48,15 @@
    }
   },
   "vgg16": {
-   "shards_on_volume": 303,
+   "shards_on_volume": 304,
    "heartbeat": {
-    "time": "2026-12-12 15:00:12",
-    "shards": 303,
-    "hf": "HF: uploaded 3 shards (0 still queued)"
+    "time": "2026-12-12 15:01:27",
+    "shards": 304,
+    "hf": "HF: uploaded 1 shards (0 still queued)"
    }
   }
  },
- "hf_shards_total": 1503,
+ "hf_shards_total": 1504,
  "hf_per_group": {
   "cifar10/densenet121/cheap": 140,
   "cifar10/densenet121/expensive": 12,
@@ -65,7 +65,7 @@
   "cifar10/resnet50/cheap": 140,
   "cifar10/resnet50/expensive": 12,
   "cifar10/vgg16/cheap": 140,
-  "cifar10/vgg16/expensive": 11,
+  "cifar10/vgg16/expensive": 12,
   "cifar10/vit_b_16/cheap": 140,
   "imagenet/densenet121/cheap": 140,
   "imagenet/densenet121/expensive": 12,
