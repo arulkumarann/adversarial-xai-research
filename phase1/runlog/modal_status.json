@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 13:33:41",
+ "updated": "2026-12-12 13:39:56",
  "calls": {
   "smoke": {
    "finished": true,
@@ -16,47 +16,52 @@
  },
  "models": {
   "resnet50": {
-   "shards_on_volume": 94,
+   "shards_on_volume": 140,
    "heartbeat": {
-    "time": "2026-12-12 13:32:43",
-    "shards": 86,
-    "hf": "HF: uploaded 86 shards (0 still queued)"
+    "time": "2026-12-12 13:37:50",
+    "shards": 140,
+    "hf": "HF: uploaded 54 shards (0 still queued)"
    }
   },
   "densenet121": {
-   "shards_on_volume": 89,
+   "shards_on_volume": 140,
    "heartbeat": {
-    "time": "2026-12-12 13:32:46",
-    "shards": 65,
-    "hf": "HF: uploaded 65 shards (0 still queued)"
+    "time": "2026-12-12 13:38:04",
+    "shards": 140,
+    "hf": "HF: uploaded 75 shards (0 still queued)"
    }
   },
   "efficientnet_b0": {
    "shards_on_volume": 140,
    "heartbeat": {
-    "time": "2026-12-12 13:32:59",
-    "shards": 119,
-    "hf": "HF: uploaded 120 shards (0 still queued)"
+    "time": "2026-12-12 13:35:15",
+    "shards": 140,
+    "hf": "HF: uploaded 20 shards (0 still queued)"
    }
   },
   "vit_b_16": {
-   "shards_on_volume": 13,
+   "shards_on_volume": 39,
    "heartbeat": {
-    "time": "2026-12-12 13:32:51",
-    "shards": 10,
-    "hf": "HF: uploaded 10 shards (0 still queued)"
+    "time": "2026-12-12 13:37:59",
+    "shards": 36,
+    "hf": "HF: uploaded 26 shards (0 still queued)"
    }
   },
   "vgg16": {
-   "shards_on_volume": 43,
-   "heartbeat": null
+   "shards_on_volume": 115,
+   "heartbeat": {
+    "time": "2026-12-12 13:33:48",
+    "shards": 38,
+    "hf": "HF: uploaded 38 shards (0 still queued)"
+   }
   }
  },
- "hf_shards_total": 281,
+ "hf_shards_total": 494,
  "hf_per_group": {
-  "imagenet/densenet121/cheap": 65,
-  "imagenet/efficientnet_b0/cheap": 120,
-  "imagenet/resnet50/cheap": 86,
-  "imagenet/vit_b_16/cheap": 10
+  "imagenet/densenet121/cheap": 140,
+  "imagenet/efficientnet_b0/cheap": 140,
+  "imagenet/resnet50/cheap": 140,
+  "imagenet/vgg16/cheap": 38,
+  "imagenet/vit_b_16/cheap": 36
  }
 }
