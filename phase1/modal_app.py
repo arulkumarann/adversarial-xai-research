@@ -38,12 +38,13 @@ image = (
     modal.Image.debian_slim(python_version="3.11")
     .apt_install("libgl1", "libglib2.0-0")
     .pip_install("torch", "torchvision", "numpy", "scipy", "pandas", "scikit-image", "matplotlib", "lime", "shap",
-                 "torchattacks", "zennit", "opencv-python-headless", "huggingface_hub", "tqdm", "pillow", "requests")
+                 "torchattacks", "zennit", "opencv-python-headless", "huggingface_hub", "tqdm", "pillow", "requests", "fastapi[standard]")
     .add_local_dir(str(REPO_ROOT / "advxai"), "/root/repo/advxai")
     .add_local_dir(str(REPO_ROOT / "phase1"), "/root/repo/phase1")
 )
 vol = modal.Volume.from_name("advxai-data", create_if_missing=True)
-hf_secret = modal.Secret.from_name("hf-token")
+hf_secret = modal.Secret.from_name("hf-token")          # HF_TOKEN=...
+control_secret = modal.Secret.from_name("control-token")  # CONTROL_TOKEN=<any long random string>; lets the web endpoint below be called
 app = modal.App(APP_NAME, image=image)
 
 
@@ -190,3 +191,55 @@ def smoke(model: str = "resnet50"):
     vol.commit()
     info.update(hf=(r.stdout.strip().splitlines() or [r.stderr[-200:]])[-1], seconds=round(time.time() - t0), shards=sum(1 for _ in Path(out).rglob("*.npz")))
     return info
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Remote control over plain HTTPS (no Modal client needed): POST {"action": "smoke"|"start"|"status"|"stop", ...}
+# with header  x-control-token: <CONTROL_TOKEN>.  Lets an agent behind a gRPC-less proxy start, watch and stop the run.
+# ---------------------------------------------------------------------------------------------------------------------
+state = modal.Dict.from_name("advxai-state", create_if_missing=True)
+
+
+@app.function(secrets=[control_secret], volumes={"/data": vol}, cpu=0.5, memory=1024, timeout=120)
+@modal.fastapi_endpoint(method="POST")
+def control(body: dict, request: "fastapi.Request"):  # noqa: F821
+    import hmac
+
+    from fastapi import HTTPException
+
+    token = request.headers.get("x-control-token", "")
+    if not hmac.compare_digest(token, os.environ.get("CONTROL_TOKEN", "unset-" + token + "x")):
+        raise HTTPException(status_code=401, detail="bad token")
+    action = body.get("action")
+    calls = state.get("calls", {})
+    if action == "smoke":
+        c = smoke.spawn(body.get("model", "resnet50")); calls["smoke"] = c.object_id; state["calls"] = calls
+        return {"started": "smoke", "call_id": c.object_id}
+    if action == "start":
+        c = pipeline.spawn(list(body.get("passes", [50, 100])), list(body.get("expensive", [10, 20])), float(body.get("max_gpu_hours", MAX_GPU_HOURS)))
+        calls["pipeline"] = c.object_id; state["calls"] = calls; state["started_at"] = time.time()
+        return {"started": "pipeline", "call_id": c.object_id}
+    if action == "stop":
+        stopped = []
+        for name, cid in calls.items():
+            try:
+                modal.FunctionCall.from_id(cid).cancel(); stopped.append(name)
+            except Exception as e:  # noqa: BLE001
+                stopped.append(f"{name}: {e!r}"[:120])
+        return {"cancelled": stopped}
+    if action == "status":
+        out = {"calls": {}, "models": {}, "started_at": state.get("started_at")}
+        for name, cid in calls.items():
+            try:
+                out["calls"][name] = {"finished": True, "result": modal.FunctionCall.from_id(cid).get(timeout=0)}
+            except TimeoutError:
+                out["calls"][name] = {"finished": False}
+            except Exception as e:  # noqa: BLE001
+                out["calls"][name] = {"error": repr(e)[:200]}
+        vol.reload()
+        for m in MODELS:
+            root = Path(f"/data/run3/{m}")
+            hb = root / "heartbeat.json"
+            out["models"][m] = {"shards_on_volume": sum(1 for _ in root.rglob("*.npz")) if root.exists() else 0, "heartbeat": json.loads(hb.read_text()) if hb.exists() else None}
+        return out
+    raise HTTPException(status_code=400, detail="unknown action")
