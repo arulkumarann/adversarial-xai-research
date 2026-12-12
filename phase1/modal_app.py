@@ -198,6 +198,38 @@ def smoke(model: str = "resnet50"):
     return info
 
 
+@app.function(cpu=1, memory=4096, volumes={"/data": vol}, secrets=[hf_secret], timeout=3600)
+def export_extras(include_checkpoints: bool = True):
+    """Copy the provenance files and the CIFAR-10 checkpoints from the Volume to Hugging Face (phase1_run3/_meta/...).
+    Needed because every model uploaded its manifest to the same path during the run, so only one survived."""
+    from huggingface_hub import CommitOperationAdd, HfApi
+
+    vol.reload()
+    api, ops, listed, acc = HfApi(), [], [], {}
+    for m in MODELS:
+        root = Path(f"/data/run3/{m}")
+        for name in ("manifest.jsonl", "failures.jsonl", "run_info.jsonl", "heartbeat.json", ".hf_uploaded.json"):
+            p = root / name
+            if p.exists():
+                ops.append(CommitOperationAdd(path_in_repo=f"{RUN_NAME}/_meta/{m}/{name.lstrip('.')}", path_or_fileobj=str(p))); listed.append(f"{m}/{name}")
+        j = Path(f"/data/checkpoints/{m}_cifar10.json")
+        if j.exists():
+            ops.append(CommitOperationAdd(path_in_repo=f"{RUN_NAME}/_meta/{m}/cifar10_finetune.json", path_or_fileobj=str(j)))
+            acc[m] = json.loads(j.read_text())
+    sel = Path("/data/selection_cifar10.json")
+    if sel.exists():
+        ops.append(CommitOperationAdd(path_in_repo=f"{RUN_NAME}/_meta/selection_cifar10.json", path_or_fileobj=str(sel))); listed.append("selection_cifar10.json")
+    api.create_commit(repo_id=HF_REPO, repo_type="dataset", operations=ops, commit_message=f"{RUN_NAME}: provenance files ({len(ops)})")
+    ck = []
+    if include_checkpoints:
+        for m in MODELS:
+            p = Path(f"/data/checkpoints/{m}_cifar10.pt")
+            if p.exists():
+                api.upload_file(path_or_fileobj=str(p), path_in_repo=f"{RUN_NAME}/_meta/{m}/{m}_cifar10.pt", repo_id=HF_REPO, repo_type="dataset", commit_message=f"{m} CIFAR-10 checkpoint")
+                ck.append(m)
+    return {"provenance_files": listed, "cifar10_finetune": acc, "checkpoints_uploaded": ck}
+
+
 # ---------------------------------------------------------------------------------------------------------------------
 # Remote control over plain HTTPS (no Modal client needed): POST {"action": "smoke"|"start"|"status"|"stop", ...}
 # with header  x-control-token: <CONTROL_TOKEN>.  Lets an agent behind a gRPC-less proxy start, watch and stop the run.
@@ -224,6 +256,9 @@ def control(body: dict, request: Request):
         c = pipeline.spawn(list(body.get("passes", [50, 100])), list(body.get("expensive", [10, 20])), float(body.get("max_gpu_hours", MAX_GPU_HOURS)))
         calls["pipeline"] = c.object_id; state["calls"] = calls; state["started_at"] = time.time()
         return {"started": "pipeline", "call_id": c.object_id}
+    if action == "export":
+        c = export_extras.spawn(bool(body.get("checkpoints", True))); calls["export"] = c.object_id; state["calls"] = calls
+        return {"started": "export", "call_id": c.object_id}
     if action == "stop":
         stopped = []
         for name, cid in calls.items():

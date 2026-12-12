@@ -1,29 +1,33 @@
-# Project status - STOPPED checkpoint 2026-12-12 09:45 (resume only when told to)
+# Project status - Phase 1 COMPLETE (2026-12-12, 22:40 IST)
 
-No Colab session is running, no timer is scheduled, no compute units are being used.
+No job is running on Modal or Colab; no timer is scheduled; nothing is using credits.
 
-## What exists, and where it is backed up
-| Item | State | Backups |
-|---|---|---|
-| Phase 0 literature survey (354 papers, 288 full texts, 165 hand-annotated) | done | GitHub `literature/`; PDFs + text in Hugging Face `phase0_literature/` (576 files) |
-| Phase 1 code (5 models, 11 attacks + sweeps, 6 explainers + LIME/SHAP, resumable recorder, sync tools) | done, tested | GitHub `advxai/`, `phase1/` |
-| Run 1 data (ImageNet, 50 imgs, ResNet-50 / DenseNet-121 / EfficientNet-B0; the ViT/VGG part was lost) | done | container `/home/user/phase1_data`; Hugging Face `phase1_run1/` (436 files); tables in `phase1/results_n50/` |
-| **Run 2 data** (ImageNet, 50 imgs, 27 attack settings, all cheap explainers): ResNet-50 140/140, DenseNet-121 140/140, EfficientNet-B0 140/140, ViT-B/16 140/140, **VGG-16 36/140 (partial)** | 596 shards, every SHA-256 verified | container `/home/user/phase1_data_run2`; Hugging Face `phase1_run2/` (596 shards, 0 missing, checked against the manifest) |
-| Run 2 logs, run info, stage markers | saved | `phase1/runlog/run2/` (GitHub) and Hugging Face `phase1_run2/_extras/` |
-| Run 2 result tables | NOT generated yet (run `phase1/summarise.py` on the run 2 data) | - |
+## Phase 1 (attacks x models x datasets, everything recorded): done on Modal
+- Models: ResNet-50, DenseNet-121, EfficientNet-B0, ViT-B/16, VGG-16 (CIFAR-10 versions fine-tuned from ImageNet weights, 224x224 input).
+- Datasets: ImageNet (776 images all five models classify correctly) and CIFAR-10 (common-correct images).
+- Images per model: 100 per dataset with the cheap explainers (Grad-CAM, Grad-CAM mid, CAM, saliency, Integrated Gradients, LRP where supported);
+  LIME + SHAP on 20 ImageNet and 10 CIFAR-10 images.
+- Attacks: noise control, FGSM, BIM, PGD (random start), JSMA, latent PGD, AutoAttack (eps 8/255 and 4/255), adversarial patch (5%, 10%),
+  explanation-targeted attack, plus epsilon sweeps (1, 2, 4, 16 /255) for FGSM, BIM, PGD, latent.
+- 2980 shards = 5 models x 596 (ImageNet cheap 280, CIFAR-10 cheap 280, ImageNet LIME/SHAP 24, CIFAR-10 LIME/SHAP 12).
+- Pipeline result: `pass N=50 done`, `pass N=100 done`, 9.05 GPU-hours summed over stages (about 8-10 dollars all-in, estimate; the Modal dashboard has the real figure).
 
-Hugging Face dataset: `arulkumarann/adversarial-xai-data` (private). Google Drive is not used (decision 2026-12-12).
+## Where everything is
+| Data | Location |
+|---|---|
+| Run 3 (this, final): 2980 shards, all verified present (exact counts per model/dataset/stage; 25 random shards downloaded and opened) | Hugging Face `arulkumarann/adversarial-xai-data` (private) `phase1_run3/`; second copy on the Modal volume `advxai-data` (`/data/run3/<model>/`) |
+| Run 2 (Colab, 596 shards) and Run 1 (Colab, 436 files) | Hugging Face `phase1_run2/`, `phase1_run1/`; local container copies |
+| Phase 0 survey corpus (PDFs/text) | Hugging Face `phase0_literature/` |
+| Code, survey tables, status files | GitHub `adversarial-xai-benchmark-v2` |
 
-## NOT done yet
-- ImageNet VGG-16 (104 of 140 shards), CIFAR-10 fine-tuning and all CIFAR-10 runs, LIME/SHAP (expensive tier),
-  and the extensions to 250 images (stages C, B, A2, C2, A3, C3, B2, BC in `phase1/overnight.sh` and `phase1/extend.sh`).
-- Phase 2 (metrics study) and Phase 3 (defences + Recovery Score).
+## Known gaps (small)
+1. Provenance files are not yet in Hugging Face: the five models overwrote one shared `manifest.jsonl`, so only one survived there; per-model
+   manifests, run_info, the CIFAR-10 image selection, the CIFAR-10 fine-tune accuracies and the five CIFAR-10 checkpoints are on the Modal volume only.
+   Fix is written (`export_extras`, action `export` in `phase1/modal_app.py`) but needs ONE redeploy from the laptop:
+   `git pull` then `python -m modal deploy phase1/modal_app.py`; then call the endpoint action `export`.
+2. Result tables for run 3 are not generated yet (`phase1/summarise.py` on the stored shards).
+3. The MDPI paper from the meeting notes is unread (needs the PDF).
 
-## How to resume (when told to)
-1. New Colab T4 session; clone the repo branch `adversarial-xai-benchmark-v2`; install requirements.
-2. Restore the finished shards onto the VM so they are skipped: from Hugging Face `phase1_run2/` (or the container copy). A small restore
-   script is still to be written; without it the finished part is simply recomputed (about 1 hour of GPU).
-3. Run `phase1/overnight.sh` (resumable) and the extension `phase1/extend.sh`.
-4. Restart the 5-minute checkpoint (`phase1/tools/tick.py`, scheduled with a self-rescheduling timer) so every new shard is pulled,
-   verified, uploaded to Hugging Face and the status pushed to GitHub.
-5. Lessons learned: the working session must never be left idle with a run in progress; copy off the VM every 5 minutes, not per model.
+## Next
+- Close gap 1, then generate result tables for all 10 model x dataset combinations.
+- Phase 2 (metrics study: Deletion/Insertion, localisation, displacement, affected vs unaffected) and Phase 3 (defences + Recovery Score) when told to.
