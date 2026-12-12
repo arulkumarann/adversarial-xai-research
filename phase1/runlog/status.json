@@ -1,22 +1,25 @@
 {
- "updated": "2026-12-12 08:40:00",
+ "updated": "2026-12-12 08:47:43",
  "session": "p2",
- "shards_on_vm": 178,
- "shards_local_verified": 178,
+ "shards_on_vm": 303,
+ "shards_local_verified": 305,
  "per_group": {
-  "imagenet/densenet121/cheap": 38,
+  "imagenet/densenet121/cheap": 140,
+  "imagenet/efficientnet_b0/cheap": 25,
   "imagenet/resnet50/cheap": 140
  },
  "stage_markers": [
+  "DONE_A_densenet121",
   "DONE_A_resnet50"
  ],
  "failures_logged": "",
  "overnight_log_tail": [
   "2026-12-12 08:24:29 == stage A: ImageNet cheap tier, N=50",
-  "2026-12-12 08:35:29 == A done resnet50"
+  "2026-12-12 08:35:29 == A done resnet50",
+  "2026-12-12 08:45:46 == A done densenet121"
  ],
  "vm_drive_sync_tail": [
-  "2026-12-12 08:38:56 Drive not mounted - waiting",
-  "2026-12-12 08:39:26 Drive not mounted - waiting"
+  "2026-12-12 08:46:26 Drive not mounted - waiting",
+  "2026-12-12 08:46:56 Drive not mounted - waiting"
  ]
 }
