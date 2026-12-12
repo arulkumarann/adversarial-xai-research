@@ -1,0 +1,16 @@
+{
+ "updated": "2026-12-12 08:25:38",
+ "session": "p2",
+ "shards_on_vm": 0,
+ "shards_local_verified": 0,
+ "per_group": {},
+ "stage_markers": [],
+ "failures_logged": "",
+ "overnight_log_tail": [
+  "2026-12-12 08:24:29 == stage A: ImageNet cheap tier, N=50"
+ ],
+ "vm_drive_sync_tail": [
+  "2026-12-12 08:24:56 Drive not mounted - waiting",
+  "2026-12-12 08:25:26 Drive not mounted - waiting"
+ ]
+}
