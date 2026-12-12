@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 13:46:43",
+ "updated": "2026-12-12 13:52:44",
  "calls": {
   "smoke": {
    "finished": true,
@@ -40,11 +40,11 @@
    }
   },
   "vit_b_16": {
-   "shards_on_volume": 67,
+   "shards_on_volume": 94,
    "heartbeat": {
-    "time": "2026-12-12 13:43:06",
-    "shards": 61,
-    "hf": "HF: uploaded 25 shards (0 still queued)"
+    "time": "2026-12-12 13:48:44",
+    "shards": 84,
+    "hf": "HF: uploaded 23 shards (0 still queued)"
    }
   },
   "vgg16": {
@@ -56,12 +56,12 @@
    }
   }
  },
- "hf_shards_total": 621,
+ "hf_shards_total": 644,
  "hf_per_group": {
   "imagenet/densenet121/cheap": 140,
   "imagenet/efficientnet_b0/cheap": 140,
   "imagenet/resnet50/cheap": 140,
   "imagenet/vgg16/cheap": 140,
-  "imagenet/vit_b_16/cheap": 61
+  "imagenet/vit_b_16/cheap": 84
  }
 }
