@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 14:12:41",
+ "updated": "2026-12-12 14:18:37",
  "calls": {
   "smoke": {
    "finished": true,
@@ -16,48 +16,53 @@
  },
  "models": {
   "resnet50": {
-   "shards_on_volume": 202,
+   "shards_on_volume": 281,
    "heartbeat": {
-    "time": "2026-12-12 13:37:50",
-    "shards": 140,
-    "hf": "HF: uploaded 54 shards (0 still queued)"
+    "time": "2026-12-12 14:13:52",
+    "shards": 215,
+    "hf": "HF: uploaded 77 shards (0 still queued)"
    }
   },
   "densenet121": {
-   "shards_on_volume": 200,
+   "shards_on_volume": 280,
    "heartbeat": {
-    "time": "2026-12-12 13:38:04",
-    "shards": 140,
-    "hf": "HF: uploaded 75 shards (0 still queued)"
+    "time": "2026-12-12 14:13:23",
+    "shards": 202,
+    "hf": "HF: uploaded 62 shards (0 still queued)"
    }
   },
   "efficientnet_b0": {
-   "shards_on_volume": 280,
+   "shards_on_volume": 287,
    "heartbeat": {
-    "time": "2026-12-12 13:35:15",
-    "shards": 140,
-    "hf": "HF: uploaded 20 shards (0 still queued)"
+    "time": "2026-12-12 14:13:54",
+    "shards": 280,
+    "hf": "HF: uploaded 140 shards (0 still queued)"
    }
   },
   "vit_b_16": {
-   "shards_on_volume": 150,
+   "shards_on_volume": 177,
    "heartbeat": {
-    "time": "2026-12-12 14:04:07",
-    "shards": 140,
-    "hf": "HF: uploaded 18 shards (0 still queued)"
+    "time": "2026-12-12 14:18:29",
+    "shards": 177,
+    "hf": "HF: uploaded 26 shards (0 still queued)"
    }
   },
   "vgg16": {
-   "shards_on_volume": 178,
+   "shards_on_volume": 257,
    "heartbeat": {
-    "time": "2026-12-12 13:45:50",
-    "shards": 140,
-    "hf": "HF: uploaded 37 shards (0 still queued)"
+    "time": "2026-12-12 14:13:55",
+    "shards": 196,
+    "hf": "HF: uploaded 57 shards (0 still queued)"
    }
   }
  },
- "hf_shards_total": 700,
+ "hf_shards_total": 1151,
  "hf_per_group": {
+  "cifar10/densenet121/cheap": 140,
+  "cifar10/efficientnet_b0/cheap": 140,
+  "cifar10/resnet50/cheap": 77,
+  "cifar10/vgg16/cheap": 57,
+  "cifar10/vit_b_16/cheap": 37,
   "imagenet/densenet121/cheap": 140,
   "imagenet/efficientnet_b0/cheap": 140,
   "imagenet/resnet50/cheap": 140,
