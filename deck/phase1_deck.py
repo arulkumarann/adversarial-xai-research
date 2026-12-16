@@ -395,6 +395,9 @@ def build():
     res_qual(prs); res_eps(prs); res_expl(prs); res_lime(prs); res_models(prs); res_traces(prs); res_findings(prs)
     met_why(prs); met_list(prs); met_ced(prs); met_preview(prs); met_quad(prs); met_sens(prs); met_recovery(prs)
     novelty(prs); roadmap(prs); sources(prs)
+    from .phase1_script import SCRIPT
+    for sl, (ttl, txt, key) in zip(prs.slides, SCRIPT):
+        sl.notes_slide.notes_text_frame.text = txt + (f"\n\nKey numbers: {key}" if key else "")
     prs.save(OUT); print("saved", OUT, len(prs.slides), "slides")
 
 if __name__ == "__main__":
